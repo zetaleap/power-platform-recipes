@@ -2,6 +2,8 @@
 title: "Convert Word, Excel & PowerPoint to PDF in Power Automate — No OneDrive, No Code"
 description: "Convert DOCX, XLSX or PPTX files to PDF in one action and save them to SharePoint — no OneDrive conversion limits, no premium connectors, using one Zetaleap action. No code."
 recipe: 53
+category: Documents & PDF
+duration: 1:28
 publish_at: 2026-12-05T18:00:00+03:00
 youtube_id: 
 ---

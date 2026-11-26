@@ -2,6 +2,8 @@
 title: "Resize Images & Remove EXIF GPS Data in Power Automate — WebP & Watermark, No Code"
 description: "Resize and convert camera photos to WebP, add a watermark and strip EXIF metadata including GPS location — 4.8 MB down to 184 KB — for privacy-safe Dataverse and SharePoint libraries, using one Zetaleap action. No code."
 recipe: 51
+category: Security & Compliance
+duration: 1:31
 publish_at: 2026-12-05T14:00:00+03:00
 youtube_id: 
 ---

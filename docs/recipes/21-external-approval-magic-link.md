@@ -2,6 +2,8 @@
 title: "Send External Approval Links from Power Apps — No Guest Accounts, Bot-Safe, No Code"
 description: "Let vendors, clients and partners approve or reject a request in one click — no Microsoft 365 guest account, no license — using a bot-safe Zetaleap magic link generated from Power Apps and Power Automate. No code."
 recipe: 21
+category: Links & Portals
+duration: 1:28
 publish_at: 2026-11-29T14:00:00+03:00
 youtube_id: 67JBbkV5PwE
 ---
@@ -10,7 +12,7 @@ youtube_id: 67JBbkV5PwE
 
 Let vendors, clients and partners approve or reject a request in one click — no Microsoft 365 guest account, no license — using a bot-safe Zetaleap magic link generated from Power Apps and Power Automate. No code.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/67JBbkV5PwE" title="Send External Approval Links from Power Apps — No Guest Accounts, Bot-Safe, No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/21.jpg)](https://www.youtube.com/watch?v=67JBbkV5PwE)
 
 ## What you'll learn
 

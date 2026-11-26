@@ -2,6 +2,8 @@
 title: "Repair Broken AI JSON in Power Automate — Turn LLM Output into Valid JSON, No Code"
 description: "AI models often return JSON with code fences, single quotes, unquoted keys or trailing commas — and Parse JSON fails. Repair it into strict RFC 8259 JSON with a fix log, using one Zetaleap action. No code."
 recipe: 27
+category: AI
+duration: 1:26
 publish_at: 2026-11-30T16:00:00+03:00
 youtube_id: Y4cCDubDtVc
 ---
@@ -10,7 +12,7 @@ youtube_id: Y4cCDubDtVc
 
 AI models often return JSON with code fences, single quotes, unquoted keys or trailing commas — and Parse JSON fails. Repair it into strict RFC 8259 JSON with a fix log, using one Zetaleap action. No code.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Y4cCDubDtVc" title="Repair Broken AI JSON in Power Automate — Turn LLM Output into Valid JSON, No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/27.jpg)](https://www.youtube.com/watch?v=Y4cCDubDtVc)
 
 ## What you'll learn
 

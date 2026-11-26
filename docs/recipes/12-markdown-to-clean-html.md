@@ -2,6 +2,8 @@
 title: "Convert Markdown to Clean HTML in Power Apps — Outlook-Ready Emails, No Code"
 description: "Turn Markdown — from Copilot/AI output, release notes or meeting summaries — into sanitized, XSS-safe HTML that is ready for Outlook emails and Power Apps HTML text, using one Zetaleap action in Power Automate. No string-replace chains, no code."
 recipe: 12
+category: Data & JSON
+duration: 1:24
 publish_at: 2026-11-27T16:00:00+03:00
 youtube_id: IxnwxRy_30M
 ---
@@ -10,7 +12,7 @@ youtube_id: IxnwxRy_30M
 
 Turn Markdown — from Copilot/AI output, release notes or meeting summaries — into sanitized, XSS-safe HTML that is ready for Outlook emails and Power Apps HTML text, using one Zetaleap action in Power Automate. No string-replace chains, no code.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/IxnwxRy_30M" title="Convert Markdown to Clean HTML in Power Apps — Outlook-Ready Emails, No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/12.jpg)](https://www.youtube.com/watch?v=IxnwxRy_30M)
 
 ## What you'll learn
 

@@ -2,6 +2,8 @@
 title: "Sign & Verify Webhooks with HMAC SHA-256 in Power Automate — Hex & Base64, No Code"
 description: "Sign outgoing API payloads and verify incoming webhook signatures with HMAC SHA-256 or SHA-512 — hex and Base64 digests plus a ready X-Signature header — using one Zetaleap action. No Azure Function, no code."
 recipe: 23
+category: Security & Compliance
+duration: 1:31
 publish_at: 2026-11-29T18:00:00+03:00
 youtube_id: 7g-rDuu4qFI
 ---
@@ -10,7 +12,7 @@ youtube_id: 7g-rDuu4qFI
 
 Sign outgoing API payloads and verify incoming webhook signatures with HMAC SHA-256 or SHA-512 — hex and Base64 digests plus a ready X-Signature header — using one Zetaleap action. No Azure Function, no code.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/7g-rDuu4qFI" title="Sign &amp; Verify Webhooks with HMAC SHA-256 in Power Automate — Hex &amp; Base64, No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/23.jpg)](https://www.youtube.com/watch?v=7g-rDuu4qFI)
 
 ## What you'll learn
 

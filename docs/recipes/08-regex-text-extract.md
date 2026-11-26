@@ -2,6 +2,8 @@
 title: "Use RegEx in Power Apps — Extract Invoice Numbers from Any Text, No Code"
 description: "Power Automate has no built-in regular expressions — now it does. Match, extract or replace text with any RegEx pattern inside Power Apps, using one Zetaleap action in Power Automate. No split/substring formulas, no Office Scripts, no code."
 recipe: 8
+category: Data & JSON
+duration: 1:23
 publish_at: 2026-11-26T18:00:00+03:00
 youtube_id: -gVpsz9KlZo
 ---
@@ -10,7 +12,7 @@ youtube_id: -gVpsz9KlZo
 
 Power Automate has no built-in regular expressions — now it does. Match, extract or replace text with any RegEx pattern inside Power Apps, using one Zetaleap action in Power Automate. No split/substring formulas, no Office Scripts, no code.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/-gVpsz9KlZo" title="Use RegEx in Power Apps — Extract Invoice Numbers from Any Text, No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/08.jpg)](https://www.youtube.com/watch?v=-gVpsz9KlZo)
 
 ## What you'll learn
 

@@ -2,6 +2,8 @@
 title: "Create Outlook Email Signatures & vCard QR Codes in Power Apps — No Code"
 description: "Generate a branded, Outlook-ready HTML email signature and a scannable vCard QR code for every employee — from one self-service Power App, using one Zetaleap action in Power Automate. No HTML tables to hand-build, no signature tools, no code."
 recipe: 19
+category: Teams & Outlook
+duration: 1:33
 publish_at: 2026-11-29T10:00:00+03:00
 youtube_id: 7f_XymrEDqM
 ---
@@ -10,7 +12,7 @@ youtube_id: 7f_XymrEDqM
 
 Generate a branded, Outlook-ready HTML email signature and a scannable vCard QR code for every employee — from one self-service Power App, using one Zetaleap action in Power Automate. No HTML tables to hand-build, no signature tools, no code.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/7f_XymrEDqM" title="Create Outlook Email Signatures &amp; vCard QR Codes in Power Apps — No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/19.jpg)](https://www.youtube.com/watch?v=7f_XymrEDqM)
 
 ## What you'll learn
 

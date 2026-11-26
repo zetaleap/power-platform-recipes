@@ -2,6 +2,8 @@
 title: "Fix Parse JSON Null Errors in Power Automate — Generate a Null-Safe Schema, No Code"
 description: "Stop \"Invalid type. Expected String but got Null\" errors: paste a sample payload and get a null-safe JSON schema for the Parse JSON action, with nullable types inferred for every property. One Zetaleap action, no code."
 recipe: 24
+category: Data & JSON
+duration: 1:22
 publish_at: 2026-11-30T10:00:00+03:00
 youtube_id: FDyVxSbDUgo
 ---
@@ -10,7 +12,7 @@ youtube_id: FDyVxSbDUgo
 
 Stop "Invalid type. Expected String but got Null" errors: paste a sample payload and get a null-safe JSON schema for the Parse JSON action, with nullable types inferred for every property. One Zetaleap action, no code.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/FDyVxSbDUgo" title="Fix Parse JSON Null Errors in Power Automate — Generate a Null-Safe Schema, No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/24.jpg)](https://www.youtube.com/watch?v=FDyVxSbDUgo)
 
 ## What you'll learn
 

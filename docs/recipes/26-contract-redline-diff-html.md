@@ -2,6 +2,8 @@
 title: "Compare Contract Clauses in Power Apps — Redline Diff with Changes Marked, No Code"
 description: "Compare two versions of a contract clause and get a word-level redline — additions in green, deletions struck through — plus a similarity score, using one Zetaleap action. Ready for Power Apps HtmlText, legal review emails or PDF. No code."
 recipe: 26
+category: Data & JSON
+duration: 1:27
 publish_at: 2026-11-30T14:00:00+03:00
 youtube_id: ZjQwjXa7J0A
 ---
@@ -10,7 +12,7 @@ youtube_id: ZjQwjXa7J0A
 
 Compare two versions of a contract clause and get a word-level redline — additions in green, deletions struck through — plus a similarity score, using one Zetaleap action. Ready for Power Apps HtmlText, legal review emails or PDF. No code.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ZjQwjXa7J0A" title="Compare Contract Clauses in Power Apps — Redline Diff with Changes Marked, No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/26.jpg)](https://www.youtube.com/watch?v=ZjQwjXa7J0A)
 
 ## What you'll learn
 

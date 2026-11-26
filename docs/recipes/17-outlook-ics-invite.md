@@ -2,6 +2,8 @@
 title: "Create Outlook Calendar Invites (.ICS) in Power Apps & Power Automate — No Code"
 description: "Generate a valid RFC 5545 .ics calendar invite — title, UTC start time, duration and a reminder — plus a Base64 payload ready to attach to Outlook emails, using one Zetaleap action in Power Automate. No hand-built iCalendar text, no code."
 recipe: 17
+category: Teams & Outlook
+duration: 1:41
 publish_at: 2026-11-28T16:00:00+03:00
 youtube_id: LdAplsUQGVI
 ---
@@ -10,7 +12,7 @@ youtube_id: LdAplsUQGVI
 
 Generate a valid RFC 5545 .ics calendar invite — title, UTC start time, duration and a reminder — plus a Base64 payload ready to attach to Outlook emails, using one Zetaleap action in Power Automate. No hand-built iCalendar text, no code.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/LdAplsUQGVI" title="Create Outlook Calendar Invites (.ICS) in Power Apps &amp; Power Automate — No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/17.jpg)](https://www.youtube.com/watch?v=LdAplsUQGVI)
 
 ## What you'll learn
 

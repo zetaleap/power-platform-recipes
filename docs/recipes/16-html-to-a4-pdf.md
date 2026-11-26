@@ -2,6 +2,8 @@
 title: "Convert HTML to PDF in Power Automate & Power Apps — A4 Invoice PDF, No Code"
 description: "Render any HTML and CSS template — invoices, quotes, certificates — into a print-ready A4 or Letter PDF, preview it in Power Apps and attach it to Outlook emails as Base64, using one Zetaleap action in Power Automate. No Word templates, no OneDrive conversion tricks, no code."
 recipe: 16
+category: Documents & PDF
+duration: 1:39
 publish_at: 2026-11-28T14:00:00+03:00
 youtube_id: a12193gHR-E
 ---
@@ -10,7 +12,7 @@ youtube_id: a12193gHR-E
 
 Render any HTML and CSS template — invoices, quotes, certificates — into a print-ready A4 or Letter PDF, preview it in Power Apps and attach it to Outlook emails as Base64, using one Zetaleap action in Power Automate. No Word templates, no OneDrive conversion tricks, no code.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/a12193gHR-E" title="Convert HTML to PDF in Power Automate &amp; Power Apps — A4 Invoice PDF, No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/16.jpg)](https://www.youtube.com/watch?v=a12193gHR-E)
 
 ## What you'll learn
 

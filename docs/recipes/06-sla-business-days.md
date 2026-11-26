@@ -2,6 +2,8 @@
 title: "Calculate SLA & Payment Due Dates in Power Apps — Skip Weekends & Holidays, No Code"
 description: "Add business days to any date and get the real SLA or invoice payment due date — weekends and public holidays (US, UK, EU, DE, TR) skipped automatically — right inside Power Apps, using one Zetaleap action in Power Automate. No date-math formulas, no holiday tables to maintain."
 recipe: 6
+category: Operations
+duration: 2:24
 publish_at: 2026-11-26T14:00:00+03:00
 youtube_id: VLY6wYAOU3k
 ---
@@ -10,7 +12,7 @@ youtube_id: VLY6wYAOU3k
 
 Add business days to any date and get the real SLA or invoice payment due date — weekends and public holidays (US, UK, EU, DE, TR) skipped automatically — right inside Power Apps, using one Zetaleap action in Power Automate. No date-math formulas, no holiday tables to maintain.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/VLY6wYAOU3k" title="Calculate SLA &amp; Payment Due Dates in Power Apps — Skip Weekends &amp; Holidays, No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/06.jpg)](https://www.youtube.com/watch?v=VLY6wYAOU3k)
 
 ## What you'll learn
 

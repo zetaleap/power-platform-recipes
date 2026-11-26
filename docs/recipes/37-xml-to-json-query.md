@@ -2,6 +2,8 @@
 title: "Convert XML to JSON in Power Automate — Parse ERP & SOAP Without xpath, No Code"
 description: "Convert ERP and SOAP XML payloads to clean JSON — or JSON back to XML — and query fields with built-in filters, using one Zetaleap action. No fragile xml() and xpath() expressions, no code."
 recipe: 37
+category: Data & JSON
+duration: 1:28
 publish_at: 2026-12-02T16:00:00+03:00
 youtube_id: 
 ---

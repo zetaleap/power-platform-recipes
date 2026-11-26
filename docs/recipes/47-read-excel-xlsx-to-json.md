@@ -2,6 +2,8 @@
 title: "Read Excel Files Without Tables in Power Automate — XLSX Rows to JSON, No Code"
 description: "Read raw Excel rows from emailed supplier spreadsheets into typed JSON — sheet and headers detected — with no Format as Table, no OneDrive locks and no Graph limits, using one Zetaleap action. No code."
 recipe: 47
+category: Data & JSON
+duration: 1:29
 publish_at: 2026-12-04T16:00:00+03:00
 youtube_id: 
 ---

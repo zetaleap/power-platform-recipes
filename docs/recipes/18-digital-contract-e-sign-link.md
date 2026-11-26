@@ -2,6 +2,8 @@
 title: "Send Contracts for E-Signature from Power Apps — Signing Link & Audit Trail, No Code"
 description: "Create a contract signing link with a SHA-256 audit seal and automatic expiry — straight from Power Apps, using one Zetaleap action in Power Automate. Light digital e-signing for NDAs, service agreements and approvals: no per-envelope fees, no code."
 recipe: 18
+category: Links & Portals
+duration: 1:33
 publish_at: 2026-11-28T18:00:00+03:00
 youtube_id: U5cNzS1KH6k
 ---
@@ -10,7 +12,7 @@ youtube_id: U5cNzS1KH6k
 
 Create a contract signing link with a SHA-256 audit seal and automatic expiry — straight from Power Apps, using one Zetaleap action in Power Automate. Light digital e-signing for NDAs, service agreements and approvals: no per-envelope fees, no code.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/U5cNzS1KH6k" title="Send Contracts for E-Signature from Power Apps — Signing Link &amp; Audit Trail, No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/18.jpg)](https://www.youtube.com/watch?v=U5cNzS1KH6k)
 
 ## What you'll learn
 

@@ -2,6 +2,8 @@
 title: "Validate URLs in Power Apps — Check Syntax, HTTP Status & Redirects Live, No Code"
 description: "Check that a website or API link is valid and actually online — syntax, live HTTP status, redirects and the real domain — before you save it to vendor or CRM records, right inside Power Apps, using one Zetaleap action in Power Automate. No HTTP requests to build, no code."
 recipe: 10
+category: Operations
+duration: 1:25
 publish_at: 2026-11-27T12:00:00+03:00
 youtube_id: o6y0g7eUN9U
 ---
@@ -10,7 +12,7 @@ youtube_id: o6y0g7eUN9U
 
 Check that a website or API link is valid and actually online — syntax, live HTTP status, redirects and the real domain — before you save it to vendor or CRM records, right inside Power Apps, using one Zetaleap action in Power Automate. No HTTP requests to build, no code.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/o6y0g7eUN9U" title="Validate URLs in Power Apps — Check Syntax, HTTP Status &amp; Redirects Live, No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/10.jpg)](https://www.youtube.com/watch?v=o6y0g7eUN9U)
 
 ## What you'll learn
 

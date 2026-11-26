@@ -2,6 +2,8 @@
 title: "Compress Large PDFs in Power Automate — Shrink 7 MB Scans to Under 2 MB, No Code"
 description: "Shrink oversized scanned PDFs with screen, ebook or prepress presets — 7.1 MB down to 1.8 MB — so they fit email limits and save SharePoint storage, using one Zetaleap action. No code."
 recipe: 43
+category: Documents & PDF
+duration: 1:27
 publish_at: 2026-12-03T18:00:00+03:00
 youtube_id: 
 ---

@@ -2,6 +2,8 @@
 title: "Explain Cron Expressions in Power Apps — Plain English & Next Run Times, No Code"
 description: "Turn any 5-field cron expression like 30 9 * * 1-5 into plain English and preview the next 5 run times in local and UTC time, using one Zetaleap action. Ideal for self-service job schedulers in Power Apps. No code."
 recipe: 29
+category: Operations
+duration: 1:26
 publish_at: 2026-12-01T10:00:00+03:00
 youtube_id: kW_awnLB9Wg
 ---
@@ -10,7 +12,7 @@ youtube_id: kW_awnLB9Wg
 
 Turn any 5-field cron expression like 30 9 * * 1-5 into plain English and preview the next 5 run times in local and UTC time, using one Zetaleap action. Ideal for self-service job schedulers in Power Apps. No code.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/kW_awnLB9Wg" title="Explain Cron Expressions in Power Apps — Plain English &amp; Next Run Times, No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/29.jpg)](https://www.youtube.com/watch?v=kW_awnLB9Wg)
 
 ## What you'll learn
 

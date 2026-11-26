@@ -2,6 +2,8 @@
 title: "Generate Invoice Payment QR Codes in Power Apps — SEPA & TR FAST, No Code"
 description: "Turn a supplier's IBAN and invoice amount into a scannable payment QR code — SEPA GiroCode (EUR) or Turkish FAST Karekod (TRY) — right inside Power Apps, with one Zetaleap action in Power Automate. The IBAN checksum is verified before the QR is created."
 recipe: 3
+category: Finance
+duration: 1:44
 publish_at: 2026-11-25T11:00:00+03:00
 youtube_id: JEYNSiWavUE
 ---
@@ -10,7 +12,7 @@ youtube_id: JEYNSiWavUE
 
 Turn a supplier's IBAN and invoice amount into a scannable payment QR code — SEPA GiroCode (EUR) or Turkish FAST Karekod (TRY) — right inside Power Apps, with one Zetaleap action in Power Automate. The IBAN checksum is verified before the QR is created.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/JEYNSiWavUE" title="Generate Invoice Payment QR Codes in Power Apps — SEPA &amp; TR FAST, No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/03.jpg)](https://www.youtube.com/watch?v=JEYNSiWavUE)
 
 ## What you'll learn
 

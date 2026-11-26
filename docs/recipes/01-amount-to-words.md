@@ -2,6 +2,8 @@
 title: "Convert Invoice Amounts to Words in Power Apps — 9 Languages, No Code"
 description: "Turn any invoice amount into legal written words — in 9 languages — inside Power Apps, using a single Zetaleap action in Power Automate. No VBA, no complex formulas, no custom code to maintain."
 recipe: 1
+category: Finance
+duration: 2:37
 publish_at: 2026-11-23T11:00:00+03:00
 youtube_id: OhkyMexpTq8
 ---
@@ -10,7 +12,7 @@ youtube_id: OhkyMexpTq8
 
 Turn any invoice amount into legal written words — in 9 languages — inside Power Apps, using a single Zetaleap action in Power Automate. No VBA, no complex formulas, no custom code to maintain.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/OhkyMexpTq8" title="Convert Invoice Amounts to Words in Power Apps — 9 Languages, No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/01.jpg)](https://www.youtube.com/watch?v=OhkyMexpTq8)
 
 ## What you'll learn
 

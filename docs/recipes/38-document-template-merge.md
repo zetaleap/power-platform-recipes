@@ -2,6 +2,8 @@
 title: "Merge JSON into Word DOCX & Text Templates in Power Automate — Mail Merge, No Code"
 description: "Fill Word DOCX or Mustache text templates with JSON data — customer letters, approvals, contracts — and get the merged document back, without premium Word Online connectors, using one Zetaleap action. No code."
 recipe: 38
+category: Documents & PDF
+duration: 1:26
 publish_at: 2026-12-02T18:00:00+03:00
 youtube_id: 
 ---

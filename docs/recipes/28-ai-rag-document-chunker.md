@@ -2,6 +2,8 @@
 title: "Chunk Documents for RAG in Power Automate — Heading-Aware AI Chunks & Tokens, No Code"
 description: "Split long text or Markdown into heading-aware, token-bounded chunks for RAG — with overlap and token counts — ready for Azure AI Search, Dataverse vectors or Copilot Studio knowledge, using one Zetaleap action. No code."
 recipe: 28
+category: AI
+duration: 1:24
 publish_at: 2026-11-30T18:00:00+03:00
 youtube_id: G7qh0mOgRm4
 ---
@@ -10,7 +12,7 @@ youtube_id: G7qh0mOgRm4
 
 Split long text or Markdown into heading-aware, token-bounded chunks for RAG — with overlap and token counts — ready for Azure AI Search, Dataverse vectors or Copilot Studio knowledge, using one Zetaleap action. No code.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/G7qh0mOgRm4" title="Chunk Documents for RAG in Power Automate — Heading-Aware AI Chunks &amp; Tokens, No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/28.jpg)](https://www.youtube.com/watch?v=G7qh0mOgRm4)
 
 ## What you'll learn
 

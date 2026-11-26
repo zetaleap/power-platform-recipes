@@ -2,6 +2,8 @@
 title: "Create UTM Campaign Links & QR Codes in Power Apps — Tracked Marketing Links, No Code"
 description: "Build a UTM-tracked campaign link — source, medium, campaign — and a scannable QR code SVG in one step, ready for posters, events and Outlook campaigns, using one Zetaleap action. No code."
 recipe: 30
+category: Links & Portals
+duration: 1:28
 publish_at: 2026-12-01T12:00:00+03:00
 youtube_id: N15w22p1uVk
 ---
@@ -10,7 +12,7 @@ youtube_id: N15w22p1uVk
 
 Build a UTM-tracked campaign link — source, medium, campaign — and a scannable QR code SVG in one step, ready for posters, events and Outlook campaigns, using one Zetaleap action. No code.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/N15w22p1uVk" title="Create UTM Campaign Links &amp; QR Codes in Power Apps — Tracked Marketing Links, No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/30.jpg)](https://www.youtube.com/watch?v=N15w22p1uVk)
 
 ## What you'll learn
 

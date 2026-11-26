@@ -2,6 +2,8 @@
 title: "Redact Emails, IBANs, Card & Phone Numbers in Power Apps — Mask PII, No Code"
 description: "Mask emails, IBANs, payment card and phone numbers in any text before it leaves your system — CRM notes, tickets, logs or AI prompts — right inside Power Apps, using one Zetaleap action in Power Automate. No regex to write, no code to maintain."
 recipe: 7
+category: Security & Compliance
+duration: 1:24
 publish_at: 2026-11-26T16:00:00+03:00
 youtube_id: WQpaRmdTNbs
 ---
@@ -10,7 +12,7 @@ youtube_id: WQpaRmdTNbs
 
 Mask emails, IBANs, payment card and phone numbers in any text before it leaves your system — CRM notes, tickets, logs or AI prompts — right inside Power Apps, using one Zetaleap action in Power Automate. No regex to write, no code to maintain.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/WQpaRmdTNbs" title="Redact Emails, IBANs, Card &amp; Phone Numbers in Power Apps — Mask PII, No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/07.jpg)](https://www.youtube.com/watch?v=WQpaRmdTNbs)
 
 ## What you'll learn
 

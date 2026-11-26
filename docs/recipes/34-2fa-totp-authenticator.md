@@ -2,6 +2,8 @@
 title: "Add 2FA TOTP Codes to Power Apps — Authenticator QR & 6-Digit Verification, No Code"
 description: "Provision a two-factor authenticator secret with a scannable QR code and verify RFC 6238 six-digit codes, so high-value approvals and wire transfers in Power Apps get a second factor, using one Zetaleap action. No code."
 recipe: 34
+category: Security & Compliance
+duration: 1:31
 publish_at: 2026-12-02T10:00:00+03:00
 youtube_id: 
 ---

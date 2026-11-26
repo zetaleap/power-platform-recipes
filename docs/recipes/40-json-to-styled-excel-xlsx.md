@@ -2,6 +2,8 @@
 title: "Export JSON to a Styled Excel XLSX in Power Automate — No Excel Connector, No Code"
 description: "Generate a styled Excel workbook — headers, formats, typed numbers — from JSON rows in memory and save it to SharePoint or attach it to Outlook, with no Excel table and no Excel connector, using one Zetaleap action. No code."
 recipe: 40
+category: Documents & PDF
+duration: 1:28
 publish_at: 2026-12-03T12:00:00+03:00
 youtube_id: 
 ---

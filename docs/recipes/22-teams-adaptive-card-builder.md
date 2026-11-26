@@ -2,6 +2,8 @@
 title: "Send Approval Adaptive Cards to Microsoft Teams from Power Apps — No JSON, No Code"
 description: "Send an interactive approval card — title, amount, budget check and Approve / Reject buttons — from Power Apps straight into a Microsoft Teams channel. Zetaleap builds the Adaptive Card v1.5 JSON, Power Automate posts it live. No Adaptive Card Designer, no hand-written JSON, no code."
 recipe: 22
+category: Teams & Outlook
+duration: 1:48
 publish_at: 2026-11-29T16:00:00+03:00
 youtube_id: OACX_D2ckV0
 ---
@@ -10,7 +12,7 @@ youtube_id: OACX_D2ckV0
 
 Send an interactive approval card — title, amount, budget check and Approve / Reject buttons — from Power Apps straight into a Microsoft Teams channel. Zetaleap builds the Adaptive Card v1.5 JSON, Power Automate posts it live. No Adaptive Card Designer, no hand-written JSON, no code.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/OACX_D2ckV0" title="Send Approval Adaptive Cards to Microsoft Teams from Power Apps — No JSON, No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/22.jpg)](https://www.youtube.com/watch?v=OACX_D2ckV0)
 
 ## What you'll learn
 

@@ -1,7 +1,9 @@
 ---
 title: "Create Branded Short Links in Power Apps — Custom Alias & Click Tracking, No Code"
-description: "Turn long product, campaign or invoice URLs into branded, trackable short links — with an optional custom alias — right inside Power Apps, using one Zetaleap action in Power Automate. No custom code, no third-party scripts. Note: Shorten URL access is activated on request — email support_team@zetale"
+description: "Turn long product, campaign or invoice URLs into branded, trackable short links — with an optional custom alias — right inside Power Apps, using one Zetaleap action in Power Automate. No custom code, no third-party scripts. Note: Shorten URL access is activated on request — email support_team@zetaleap.com with your destination domain(s) and use case."
 recipe: 5
+category: Links & Portals
+duration: 2:19
 publish_at: 2026-11-26T12:00:00+03:00
 youtube_id: pAgZ7dZD2XA
 ---
@@ -10,7 +12,7 @@ youtube_id: pAgZ7dZD2XA
 
 Turn long product, campaign or invoice URLs into branded, trackable short links — with an optional custom alias — right inside Power Apps, using one Zetaleap action in Power Automate. No custom code, no third-party scripts. Note: Shorten URL access is activated on request — email support_team@zetaleap.com with your destination domain(s) and use case.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/pAgZ7dZD2XA" title="Create Branded Short Links in Power Apps — Custom Alias &amp; Click Tracking, No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/05.jpg)](https://www.youtube.com/watch?v=pAgZ7dZD2XA)
 
 ## What you'll learn
 

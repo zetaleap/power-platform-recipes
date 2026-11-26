@@ -2,6 +2,8 @@
 title: "List SFTP Files in Power Apps — Managed SFTP & Storage Vault for Bank Files, No Code"
 description: "Browse bank and ERP files synced from SFTP — MT940, CAMT.053, EDI CSV — in the Zetaleap Storage Vault, straight from Power Apps, and chain them into parsing flows, using one Zetaleap action. No SSH, no code."
 recipe: 58
+category: Operations
+duration: 1:27
 publish_at: 2026-12-06T18:00:00+03:00
 youtube_id: 
 ---

@@ -2,6 +2,8 @@
 title: "Parse CSV to Typed JSON in Power Apps — Semicolon CSV & Auto Types, No Code"
 description: "Turn raw CSV text — comma, semicolon, tab or pipe — into a typed JSON array with numbers and booleans already converted, right inside Power Apps, using one Zetaleap action in Power Automate. No split() loops, no Select actions, no code."
 recipe: 9
+category: Data & JSON
+duration: 1:26
 publish_at: 2026-11-27T10:00:00+03:00
 youtube_id: RFNK8zYfLMQ
 ---
@@ -10,7 +12,7 @@ youtube_id: RFNK8zYfLMQ
 
 Turn raw CSV text — comma, semicolon, tab or pipe — into a typed JSON array with numbers and booleans already converted, right inside Power Apps, using one Zetaleap action in Power Automate. No split() loops, no Select actions, no code.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/RFNK8zYfLMQ" title="Parse CSV to Typed JSON in Power Apps — Semicolon CSV &amp; Auto Types, No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/09.jpg)](https://www.youtube.com/watch?v=RFNK8zYfLMQ)
 
 ## What you'll learn
 

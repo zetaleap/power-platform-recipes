@@ -2,6 +2,8 @@
 title: "Track Record Changes in Power Apps — Before/After JSON Audit Diff Table, No Code"
 description: "Compare the before and after version of any record — vendor, customer, price list — and get a field-level audit table of what changed, with secrets auto-masked, using one Zetaleap action. Ready for HtmlText or Outlook. No code."
 recipe: 25
+category: Data & JSON
+duration: 1:27
 publish_at: 2026-11-30T12:00:00+03:00
 youtube_id: nt-wrMsVrzU
 ---
@@ -10,7 +12,7 @@ youtube_id: nt-wrMsVrzU
 
 Compare the before and after version of any record — vendor, customer, price list — and get a field-level audit table of what changed, with secrets auto-masked, using one Zetaleap action. Ready for HtmlText or Outlook. No code.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/nt-wrMsVrzU" title="Track Record Changes in Power Apps — Before/After JSON Audit Diff Table, No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/25.jpg)](https://www.youtube.com/watch?v=nt-wrMsVrzU)
 
 ## What you'll learn
 

@@ -2,6 +2,8 @@
 title: "Validate Email Domains (MX, SPF, DMARC) & Tax IDs in Power Apps — No Code"
 description: "Check an email address live — syntax, disposable mail, MX, SPF and DMARC records — and validate a corporate tax ID checksum in one step, using one Zetaleap action. Block fake signups and typos in Power Apps forms. No code."
 recipe: 32
+category: Operations
+duration: 1:30
 publish_at: 2026-12-01T16:00:00+03:00
 youtube_id: 
 ---

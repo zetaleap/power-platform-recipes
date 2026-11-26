@@ -2,6 +2,8 @@
 title: "Get Live Currency Exchange Rates in Power Apps — 150+ Currencies, No Code"
 description: "Pull real-time exchange rates for 150+ ISO 4217 currencies against any base currency — EUR, USD, GBP and more — right inside Power Apps, using one Zetaleap action in Power Automate. No rate-provider API keys, no HTTP calls to build, no code."
 recipe: 11
+category: Finance
+duration: 1:25
 publish_at: 2026-11-27T14:00:00+03:00
 youtube_id: 4WorON-lOjY
 ---
@@ -10,7 +12,7 @@ youtube_id: 4WorON-lOjY
 
 Pull real-time exchange rates for 150+ ISO 4217 currencies against any base currency — EUR, USD, GBP and more — right inside Power Apps, using one Zetaleap action in Power Automate. No rate-provider API keys, no HTTP calls to build, no code.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/4WorON-lOjY" title="Get Live Currency Exchange Rates in Power Apps — 150+ Currencies, No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/11.jpg)](https://www.youtube.com/watch?v=4WorON-lOjY)
 
 ## What you'll learn
 

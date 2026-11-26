@@ -2,6 +2,8 @@
 title: "Create Executive Bar, Donut & Gauge Charts in Power Apps — SVG, No Chart License"
 description: "Render crisp executive charts — bar, donut or gauge — as SVG and show them in a Power Apps Image control, Teams card or Outlook digest, using one Zetaleap action. No third-party chart license, no code."
 recipe: 31
+category: Visuals
+duration: 1:26
 publish_at: 2026-12-01T14:00:00+03:00
 youtube_id: MUQWqrxwrxM
 ---
@@ -10,7 +12,7 @@ youtube_id: MUQWqrxwrxM
 
 Render crisp executive charts — bar, donut or gauge — as SVG and show them in a Power Apps Image control, Teams card or Outlook digest, using one Zetaleap action. No third-party chart license, no code.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/MUQWqrxwrxM" title="Create Executive Bar, Donut &amp; Gauge Charts in Power Apps — SVG, No Chart License" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/31.jpg)](https://www.youtube.com/watch?v=MUQWqrxwrxM)
 
 ## What you'll learn
 

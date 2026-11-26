@@ -2,6 +2,8 @@
 title: "Fuzzy Match Vendor Names & Remove Duplicates in Power Automate — No Code"
 description: "Match a misspelled supplier name to your ERP vendor master with a similarity score, or deduplicate JSON records, with legal suffixes like GmbH, BV and Ltd normalized, using one Zetaleap action. No code."
 recipe: 33
+category: Operations
+duration: 1:25
 publish_at: 2026-12-01T18:00:00+03:00
 youtube_id: 
 ---

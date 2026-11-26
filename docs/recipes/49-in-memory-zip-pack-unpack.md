@@ -2,6 +2,8 @@
 title: "Create & Extract ZIP Files in Power Automate — In-Memory ZIP Pack & Unpack, No Code"
 description: "Bundle several files into a ZIP archive in memory — or unpack an incoming ZIP attachment — and save it to SharePoint, using one Zetaleap action. No OneDrive extract, no temp folders, no code."
 recipe: 49
+category: Data & JSON
+duration: 1:30
 publish_at: 2026-12-05T10:00:00+03:00
 youtube_id: 
 ---

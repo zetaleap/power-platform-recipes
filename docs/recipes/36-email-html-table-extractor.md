@@ -2,6 +2,8 @@
 title: "Extract Tables from Email HTML to JSON in Power Automate — Strip Replies, No Code"
 description: "Clean incoming email HTML — strip quoted replies and signatures — and turn embedded HTML tables into structured JSON rows ready for SharePoint, Dataverse or Apply to each, using one Zetaleap action. No code."
 recipe: 36
+category: Data & JSON
+duration: 1:28
 publish_at: 2026-12-02T14:00:00+03:00
 youtube_id: 
 ---

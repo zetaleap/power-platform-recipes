@@ -2,6 +2,8 @@
 title: "Convert PDF Pages to Images & Images to PDF in Power Automate — No Code"
 description: "Split a PDF into page images at 150 DPI for previews and vision AI, or stitch mobile receipt photos into a single PDF, using one Zetaleap action. Show the pages in a Power Apps gallery. No code."
 recipe: 45
+category: Documents & PDF
+duration: 1:29
 publish_at: 2026-12-04T12:00:00+03:00
 youtube_id: 
 ---

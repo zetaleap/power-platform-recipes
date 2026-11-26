@@ -2,6 +2,8 @@
 title: "Parse .EML Emails & Extract Attachments in Power Automate — No Outlook, No Code"
 description: "Parse RFC 5322 .eml files — from, to, subject, body — and extract their attachments as Base64 from SharePoint archives or legal discovery folders, using one Zetaleap action. No Outlook desktop, no code."
 recipe: 50
+category: Data & JSON
+duration: 1:28
 publish_at: 2026-12-05T12:00:00+03:00
 youtube_id: 
 ---

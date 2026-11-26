@@ -2,6 +2,8 @@
 title: "Extract Text, Tables & Metadata from Word DOCX in Power Automate — No Code"
 description: "Extract plain text, headings, tables and author metadata from Word DOCX files — ready for AI summaries, RAG chunking, search indexing or Dataverse — using one Zetaleap action. No code."
 recipe: 48
+category: Documents & PDF
+duration: 1:29
 publish_at: 2026-12-04T18:00:00+03:00
 youtube_id: 
 ---

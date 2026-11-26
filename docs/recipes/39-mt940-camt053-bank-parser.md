@@ -2,6 +2,8 @@
 title: "Parse MT940 & CAMT.053 Bank Statements in Power Automate — Reconciliation, No Code"
 description: "Parse SWIFT MT940 and ISO 20022 CAMT.053 bank statements into balances and ledger lines — IBAN, credits, debits, remittance text — ready for ERP reconciliation, using one Zetaleap action. No code."
 recipe: 39
+category: Finance
+duration: 1:35
 publish_at: 2026-12-03T10:00:00+03:00
 youtube_id: 
 ---

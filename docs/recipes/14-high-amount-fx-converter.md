@@ -2,6 +2,8 @@
 title: "Convert Invoice Amounts to Any Currency in Power Apps — Live FX Rates, No Code"
 description: "Convert contract and invoice amounts — like €250,000 — into USD, GBP, TRY and CHF with live exchange rates, right inside Power Apps, using one Zetaleap action in Power Automate and a simple Power Fx formula. No rate tables to update, no code."
 recipe: 14
+category: Finance
+duration: 1:39
 publish_at: 2026-11-28T10:00:00+03:00
 youtube_id: ZWpq-3wtpCU
 ---
@@ -10,7 +12,7 @@ youtube_id: ZWpq-3wtpCU
 
 Convert contract and invoice amounts — like €250,000 — into USD, GBP, TRY and CHF with live exchange rates, right inside Power Apps, using one Zetaleap action in Power Automate and a simple Power Fx formula. No rate tables to update, no code.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ZWpq-3wtpCU" title="Convert Invoice Amounts to Any Currency in Power Apps — Live FX Rates, No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/14.jpg)](https://www.youtube.com/watch?v=ZWpq-3wtpCU)
 
 ## What you'll learn
 

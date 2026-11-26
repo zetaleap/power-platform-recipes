@@ -2,6 +2,8 @@
 title: "Scan Uploaded Files for Malware & OCR Text in Power Automate — Multilingual, No Code"
 description: "Check uploaded files against malware signatures and extract OCR text in English, Turkish or German in one step — gate external portal uploads and index scanned invoices into Dataverse, using one Zetaleap action. No code."
 recipe: 52
+category: Security & Compliance
+duration: 1:28
 publish_at: 2026-12-05T16:00:00+03:00
 youtube_id: 
 ---

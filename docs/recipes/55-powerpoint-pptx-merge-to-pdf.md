@@ -2,6 +2,8 @@
 title: "Generate PowerPoint Decks from Data in Power Automate — PPTX & PDF, No Code"
 description: "Fill PowerPoint slide placeholders from CRM or Power Apps data and export a personalized deck as PPTX or PDF — QBRs, proposals, client reports — using one Zetaleap action. No code."
 recipe: 55
+category: Documents & PDF
+duration: 1:31
 publish_at: 2026-12-06T12:00:00+03:00
 youtube_id: 
 ---

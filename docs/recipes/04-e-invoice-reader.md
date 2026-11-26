@@ -2,6 +2,8 @@
 title: "Read E-Invoices (PEPPOL & UBL XML) in Power Apps — One Click, No Code"
 description: "Turn a PEPPOL BIS 3.0 or UBL-TR e-invoice XML into structured data and a printable invoice in one step — right inside Power Apps, with one Zetaleap action in Power Automate. No XPath, no XML parsing expressions, no custom code."
 recipe: 4
+category: Finance
+duration: 1:45
 publish_at: 2026-11-26T10:00:00+03:00
 youtube_id: D-JNOEMgyXk
 ---
@@ -10,7 +12,7 @@ youtube_id: D-JNOEMgyXk
 
 Turn a PEPPOL BIS 3.0 or UBL-TR e-invoice XML into structured data and a printable invoice in one step — right inside Power Apps, with one Zetaleap action in Power Automate. No XPath, no XML parsing expressions, no custom code.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/D-JNOEMgyXk" title="Read E-Invoices (PEPPOL &amp; UBL XML) in Power Apps — One Click, No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/04.jpg)](https://www.youtube.com/watch?v=D-JNOEMgyXk)
 
 ## What you'll learn
 

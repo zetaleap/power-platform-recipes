@@ -2,6 +2,8 @@
 title: "Collect Files from Suppliers & Clients in Power Apps — Upload Portal Link, No Code"
 description: "Send external clients and suppliers a secure upload link to collect documents — KYC files, invoices, onboarding forms — with expiry and file limits, created right from Power Apps using one Zetaleap action in Power Automate. No guest Microsoft 365 licenses, no SharePoint sharing setup, no code."
 recipe: 15
+category: Links & Portals
+duration: 1:36
 publish_at: 2026-11-28T12:00:00+03:00
 youtube_id: NlDU-fn2ZJI
 ---
@@ -10,7 +12,7 @@ youtube_id: NlDU-fn2ZJI
 
 Send external clients and suppliers a secure upload link to collect documents — KYC files, invoices, onboarding forms — with expiry and file limits, created right from Power Apps using one Zetaleap action in Power Automate. No guest Microsoft 365 licenses, no SharePoint sharing setup, no code.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/NlDU-fn2ZJI" title="Collect Files from Suppliers &amp; Clients in Power Apps — Upload Portal Link, No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/15.jpg)](https://www.youtube.com/watch?v=NlDU-fn2ZJI)
 
 ## What you'll learn
 

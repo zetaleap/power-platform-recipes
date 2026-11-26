@@ -2,6 +2,8 @@
 title: "Create Cloud Folders from Power Apps — Zetaleap Drive File Manager, No Code"
 description: "Create color-coded client folders in Zetaleap Drive straight from Power Apps and list their contents in a gallery — a simple cloud document portal — using Zetaleap actions in Power Automate. No code."
 recipe: 56
+category: Operations
+duration: 1:20
 publish_at: 2026-12-06T14:00:00+03:00
 youtube_id: 
 ---

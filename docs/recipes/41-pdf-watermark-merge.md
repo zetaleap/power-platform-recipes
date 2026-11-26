@@ -2,6 +2,8 @@
 title: "Watermark & Merge PDFs in Power Automate — Page Numbers & Page Extract, No Code"
 description: "Merge PDF files, stamp a diagonal CONFIDENTIAL watermark and page numbers, or extract page ranges in one action — no third-party PDF desktop tools, using one Zetaleap action. No code."
 recipe: 41
+category: Documents & PDF
+duration: 1:29
 publish_at: 2026-12-03T14:00:00+03:00
 youtube_id: 
 ---

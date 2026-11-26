@@ -2,6 +2,8 @@
 title: "Fill Excel & PowerPoint Templates with Data in Power Automate — Quote Rows, No Code"
 description: "Populate Excel and PowerPoint templates with JSON — single fields and repeating rows like quote lines — while formulas and styling stay intact, or list every placeholder tag first, using one Zetaleap action. No code."
 recipe: 54
+category: Documents & PDF
+duration: 1:28
 publish_at: 2026-12-06T10:00:00+03:00
 youtube_id: 
 ---

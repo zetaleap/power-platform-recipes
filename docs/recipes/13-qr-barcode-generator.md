@@ -2,6 +2,8 @@
 title: "Generate QR Codes & Code-128 Barcodes in Power Apps — SVG, No Code"
 description: "Create crisp, scannable QR codes and Code-128 barcodes as SVG — with a ready Power Apps image data URI and an Outlook img tag — for asset tags, badges and warehouse labels, using one Zetaleap action in Power Automate. No third-party QR websites, no code."
 recipe: 13
+category: Visuals
+duration: 1:30
 publish_at: 2026-11-27T18:00:00+03:00
 youtube_id: 5NesHxgbnUw
 ---
@@ -10,7 +12,7 @@ youtube_id: 5NesHxgbnUw
 
 Create crisp, scannable QR codes and Code-128 barcodes as SVG — with a ready Power Apps image data URI and an Outlook img tag — for asset tags, badges and warehouse labels, using one Zetaleap action in Power Automate. No third-party QR websites, no code.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/5NesHxgbnUw" title="Generate QR Codes &amp; Code-128 Barcodes in Power Apps — SVG, No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/13.jpg)](https://www.youtube.com/watch?v=5NesHxgbnUw)
 
 ## What you'll learn
 

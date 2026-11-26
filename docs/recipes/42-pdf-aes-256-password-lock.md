@@ -2,6 +2,8 @@
 title: "Password-Protect PDFs with AES-256 in Power Automate — Lock & Unlock, No Code"
 description: "Encrypt a PDF with an AES-256 password — payslips, HR letters, statements — or unlock an incoming protected PDF, and attach it straight to Outlook, using one Zetaleap action. No code."
 recipe: 42
+category: Documents & PDF
+duration: 1:30
 publish_at: 2026-12-03T16:00:00+03:00
 youtube_id: 
 ---

@@ -2,6 +2,8 @@
 title: "Decode JWT Claims & Build Safe OData Filters in Power Automate — No Code"
 description: "Inspect a JWT token — header, roles, tenant ID and expiry — or build injection-safe OData filter strings for SharePoint and Dataverse with quotes escaped automatically, using one Zetaleap action. No code."
 recipe: 35
+category: Security & Compliance
+duration: 1:31
 publish_at: 2026-12-02T12:00:00+03:00
 youtube_id: 
 ---

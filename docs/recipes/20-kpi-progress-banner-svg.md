@@ -2,6 +2,8 @@
 title: "Create KPI & SLA Progress Bars in Power Apps — SVG Banner for Dashboards, No Code"
 description: "Turn any target vs. actual number — sales goals, SLA uptime, sprint progress — into a crisp SVG progress banner for Power Apps dashboards, Teams cards and executive emails, using one Zetaleap action in Power Automate. No charting libraries, no SVG to hand-write, no code."
 recipe: 20
+category: Visuals
+duration: 1:40
 publish_at: 2026-11-29T12:00:00+03:00
 youtube_id: yl7K5dQ8UBI
 ---
@@ -10,7 +12,7 @@ youtube_id: yl7K5dQ8UBI
 
 Turn any target vs. actual number — sales goals, SLA uptime, sprint progress — into a crisp SVG progress banner for Power Apps dashboards, Teams cards and executive emails, using one Zetaleap action in Power Automate. No charting libraries, no SVG to hand-write, no code.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/yl7K5dQ8UBI" title="Create KPI &amp; SLA Progress Bars in Power Apps — SVG Banner for Dashboards, No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/20.jpg)](https://www.youtube.com/watch?v=yl7K5dQ8UBI)
 
 ## What you'll learn
 

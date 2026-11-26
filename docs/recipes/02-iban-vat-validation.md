@@ -2,6 +2,8 @@
 title: "Validate Vendor IBAN & VAT Numbers in Power Apps — Catch Typos, No Code"
 description: "Check a supplier's IBAN (ISO 13616 MOD-97) and EU, UK or Turkish VAT / tax number before you onboard the vendor or send a payment — right inside Power Apps, with one Zetaleap action in Power Automate. No regex, no VBA, no custom code."
 recipe: 2
+category: Finance
+duration: 1:47
 publish_at: 2026-11-24T11:00:00+03:00
 youtube_id: TOsJ7Zk9mtM
 ---
@@ -10,7 +12,7 @@ youtube_id: TOsJ7Zk9mtM
 
 Check a supplier's IBAN (ISO 13616 MOD-97) and EU, UK or Turkish VAT / tax number before you onboard the vendor or send a payment — right inside Power Apps, with one Zetaleap action in Power Automate. No regex, no VBA, no custom code.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/TOsJ7Zk9mtM" title="Validate Vendor IBAN &amp; VAT Numbers in Power Apps — Catch Typos, No Code" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+[![Watch on YouTube](../assets/thumbs/02.jpg)](https://www.youtube.com/watch?v=TOsJ7Zk9mtM)
 
 ## What you'll learn
 

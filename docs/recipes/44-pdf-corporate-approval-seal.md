@@ -2,6 +2,8 @@
 title: "Stamp an Approval Seal on PDFs in Power Automate — APPROVED Invoices, No Code"
 description: "Stamp a corporate APPROVED seal — or your own PNG badge — with name and date onto PDF invoices and purchase orders right after an approval completes, using one Zetaleap action. No code."
 recipe: 44
+category: Documents & PDF
+duration: 1:29
 publish_at: 2026-12-04T10:00:00+03:00
 youtube_id: 
 ---

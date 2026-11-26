@@ -2,6 +2,8 @@
 title: "Fill & Flatten PDF Forms in Power Automate — AcroForm Fields from Power Apps, No Code"
 description: "Inspect a fillable PDF form's fields, populate them from Power Apps — text and checkboxes — and flatten the result into a tamper-proof read-only PDF, using one Zetaleap action. No code."
 recipe: 46
+category: Documents & PDF
+duration: 1:30
 publish_at: 2026-12-04T14:00:00+03:00
 youtube_id: 
 ---
