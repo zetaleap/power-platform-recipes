@@ -1,0 +1,111 @@
+---
+title: "Resize Images & Remove EXIF GPS Data in Power Automate — WebP & Watermark, No Code"
+description: "Resize and convert camera photos to WebP, add a watermark and strip EXIF metadata including GPS location — 4.8 MB down to 184 KB — for privacy-safe Dataverse and SharePoint libraries, using one Zetaleap action. No code."
+recipe: 51
+publish_at: 2026-12-05T14:00:00+03:00
+youtube_id: 
+---
+
+# Resize Images & Remove EXIF GPS Data in Power Automate — WebP & Watermark, No Code
+
+Resize and convert camera photos to WebP, add a watermark and strip EXIF metadata including GPS location — 4.8 MB down to 184 KB — for privacy-safe Dataverse and SharePoint libraries, using one Zetaleap action. No code.
+
+## What you'll learn
+
+- Create a Power Automate flow (Power Apps V2 trigger) with 2 Text inputs
+- Add the Zetaleap Image Resize & EXIF Stripper action and map the inputs
+- Wire the button, Savings Badge & EXIF Status formulas in Power Apps
+- Shrink a 4.8 MB camera photo & wipe GPS data
+
+## Prerequisites
+
+- A Zetaleap account and the **Zetaleap** connector in Power Automate — [zetaleap.com](https://zetaleap.com)
+- Power Automate (instant cloud flow with the **Power Apps (V2)** trigger)
+- A Power Apps canvas app
+
+## Step-by-step
+
+### 1. Create the flow
+
+Create an **instant cloud flow** named `ZetaleapImageTools` with the **Power Apps (V2)** trigger and these inputs:
+
+| Input | Type |
+|---|---|
+| `ImageBase64` | Text |
+| `WatermarkLabel` | Text |
+
+### 2. Add the Zetaleap action
+
+Add an action, search for **zetaleap strip exif** and pick **Resize Convert Watermark Image and Strip EXIF Metadata**. Map the fields:
+
+| Field | Value |
+|---|---|
+| Source Image Base64 * | `ImageBase64` (dynamic content) |
+| Optional Watermark Label | `WatermarkLabel` (dynamic content) |
+
+Optional (advanced parameters): **Target Format / Strip EXIF & GPS** = `webp (Q82) · Yes`.
+
+### 3. Return the result to Power Apps
+
+Add **Respond to a Power App or flow**, add a **Text** output named `result` and set it to:
+
+```text
+string(outputs('Resize_Convert_Watermark_Image_and_Strip_EXIF_Metadata')?['body'])
+```
+
+Save the flow.
+
+### 4. Wire it up in Power Apps
+
+Add the flow to your app (**Power Automate** pane → `ZetaleapImageTools`), then set these properties:
+
+**btnOptimizeImg.OnSelect**
+
+```powerapps
+Set(varImg, ParseJSON(ZetaleapImageTools.Run(varPhotoB64, txtStamp.Text).result))
+```
+
+**lblSavings.Text**
+
+```powerapps
+"WebP · " & Text(varImg.savingsPercent) & "% Smaller"
+```
+
+**lblExifStripped.Text**
+
+```powerapps
+If(Boolean(varImg.exifStripped), "EXIF & GPS Stripped", "Retained")
+```
+
+### 5. Run it
+
+Sample input used in the video:
+
+`ImageBase64`
+
+```text
+IMG_4821_Warehouse.jpg (4032x3024 · 4.8 MB)
+```
+
+`WatermarkLabel`
+
+```text
+ZETALEAP AUDIT · SITE 09
+```
+
+### Sample response
+
+```json
+{
+  "success": true,
+  "outputFormat": "webp",
+  "width": 1280,
+  "height": 960,
+  "exifStripped": true,
+  "savingsPercent": 96.2
+}
+```
+
+## Need help or a custom solution?
+
+Contact the Zetaleap Support Team: [support_team@zetaleap.com](mailto:support_team@zetaleap.com) · [zetaleap.com](https://zetaleap.com)
