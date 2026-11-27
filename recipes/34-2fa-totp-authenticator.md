@@ -5,12 +5,16 @@ recipe: 34
 category: Security & Compliance
 duration: 1:31
 publish_at: 2026-12-02T10:00:00+03:00
-youtube_id: 
+youtube_id: Kx7RjcI8x_k
 ---
 
 # Add 2FA TOTP Codes to Power Apps — Authenticator QR & 6-Digit Verification, No Code
 
 Provision a two-factor authenticator secret with a scannable QR code and verify RFC 6238 six-digit codes, so high-value approvals and wire transfers in Power Apps get a second factor, using one Zetaleap action. No code.
+
+[![Watch on YouTube](https://i.ytimg.com/vi/Kx7RjcI8x_k/maxresdefault.jpg)](https://www.youtube.com/watch?v=Kx7RjcI8x_k)
+
+📖 Read it on the site: [docs.zetaleap.com](https://docs.zetaleap.com/recipes/34-2fa-totp-authenticator/)
 
 ## What you'll learn
 
@@ -18,6 +22,16 @@ Provision a two-factor authenticator secret with a scannable QR code and verify 
 - Add the Zetaleap 2FA TOTP Authenticator action and map the inputs
 - Wire the button, QR Image & Base32 Secret formulas in Power Apps
 - Generate a live Authenticator QR & 6-digit code
+
+## Chapters
+
+- [00:00](https://www.youtube.com/watch?v=Kx7RjcI8x_k&t=0s) Intro
+- [00:14](https://www.youtube.com/watch?v=Kx7RjcI8x_k&t=14s) Create the flow & add Zetaleap 2FA TOTP Authenticator action
+- [00:32](https://www.youtube.com/watch?v=Kx7RjcI8x_k&t=32s) Return TOTP secret & QR JSON via fx expression
+- [00:44](https://www.youtube.com/watch?v=Kx7RjcI8x_k&t=44s) Wire button, QR Image & Base32 Secret formulas
+- [00:58](https://www.youtube.com/watch?v=Kx7RjcI8x_k&t=58s) Run it — generate a live Authenticator QR & 6-digit code
+- [01:09](https://www.youtube.com/watch?v=Kx7RjcI8x_k&t=69s) Verify Zetaleap output & Respond payload in Run details
+- [01:20](https://www.youtube.com/watch?v=Kx7RjcI8x_k&t=80s) Need help or a custom solution?
 
 ## Prerequisites
 

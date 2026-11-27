@@ -5,12 +5,16 @@ recipe: 35
 category: Security & Compliance
 duration: 1:31
 publish_at: 2026-12-02T12:00:00+03:00
-youtube_id: 
+youtube_id: jTWXbFdqV9A
 ---
 
 # Decode JWT Claims & Build Safe OData Filters in Power Automate — No Code
 
 Inspect a JWT token — header, roles, tenant ID and expiry — or build injection-safe OData filter strings for SharePoint and Dataverse with quotes escaped automatically, using one Zetaleap action. No code.
+
+[![Watch on YouTube](https://i.ytimg.com/vi/jTWXbFdqV9A/maxresdefault.jpg)](https://www.youtube.com/watch?v=jTWXbFdqV9A)
+
+📖 Read it on the site: [docs.zetaleap.com](https://docs.zetaleap.com/recipes/35-jwt-claims-odata-builder/)
 
 ## What you'll learn
 
@@ -18,6 +22,16 @@ Inspect a JWT token — header, roles, tenant ID and expiry — or build injecti
 - Add the Zetaleap OData & JWT Inspector action and map the inputs
 - Wire the button, Role Claim & Expiry UTC formulas in Power Apps
 - Decode claims, tenant ID & token expiry
+
+## Chapters
+
+- [00:00](https://www.youtube.com/watch?v=jTWXbFdqV9A&t=0s) Intro
+- [00:12](https://www.youtube.com/watch?v=jTWXbFdqV9A&t=12s) Create the flow & add Zetaleap OData & JWT Inspector action
+- [00:30](https://www.youtube.com/watch?v=jTWXbFdqV9A&t=30s) Return decoded claims JSON via fx expression and save
+- [00:43](https://www.youtube.com/watch?v=jTWXbFdqV9A&t=43s) Wire button, Role Claim & Expiry UTC formulas
+- [00:57](https://www.youtube.com/watch?v=jTWXbFdqV9A&t=57s) Run it — decode claims, tenant ID & token expiry
+- [01:09](https://www.youtube.com/watch?v=jTWXbFdqV9A&t=69s) Verify Zetaleap output & Respond payload in Run details
+- [01:20](https://www.youtube.com/watch?v=jTWXbFdqV9A&t=80s) Need help or a custom solution?
 
 ## Prerequisites
 

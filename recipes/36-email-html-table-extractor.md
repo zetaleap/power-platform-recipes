@@ -5,12 +5,16 @@ recipe: 36
 category: Data & JSON
 duration: 1:28
 publish_at: 2026-12-02T14:00:00+03:00
-youtube_id: 
+youtube_id: dDuMc1adZ5U
 ---
 
 # Extract Tables from Email HTML to JSON in Power Automate — Strip Replies, No Code
 
 Clean incoming email HTML — strip quoted replies and signatures — and turn embedded HTML tables into structured JSON rows ready for SharePoint, Dataverse or Apply to each, using one Zetaleap action. No code.
+
+[![Watch on YouTube](https://i.ytimg.com/vi/dDuMc1adZ5U/maxresdefault.jpg)](https://www.youtube.com/watch?v=dDuMc1adZ5U)
+
+📖 Read it on the site: [docs.zetaleap.com](https://docs.zetaleap.com/recipes/36-email-html-table-extractor/)
 
 ## What you'll learn
 
@@ -18,6 +22,16 @@ Clean incoming email HTML — strip quoted replies and signatures — and turn e
 - Add the Zetaleap Clean Email HTML & Table Extractor and map the inputs
 - Wire the button, Clean Text & Extracted Table formulas in Power Apps
 - Strip quoted replies & extract structured rows
+
+## Chapters
+
+- [00:00](https://www.youtube.com/watch?v=dDuMc1adZ5U&t=0s) Intro
+- [00:12](https://www.youtube.com/watch?v=dDuMc1adZ5U&t=12s) Create the flow & add Zetaleap Clean Email HTML & Table Extractor
+- [00:31](https://www.youtube.com/watch?v=dDuMc1adZ5U&t=31s) Return extracted tables JSON via fx expression
+- [00:43](https://www.youtube.com/watch?v=dDuMc1adZ5U&t=43s) Wire button, Clean Text & Extracted Table formulas
+- [00:56](https://www.youtube.com/watch?v=dDuMc1adZ5U&t=56s) Run it — strip quoted replies & extract structured rows
+- [01:06](https://www.youtube.com/watch?v=dDuMc1adZ5U&t=66s) Verify Zetaleap output & Respond payload in Run details
+- [01:17](https://www.youtube.com/watch?v=dDuMc1adZ5U&t=77s) Need help or a custom solution?
 
 ## Prerequisites
 

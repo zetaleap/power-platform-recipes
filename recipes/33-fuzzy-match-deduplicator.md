@@ -5,12 +5,16 @@ recipe: 33
 category: Operations
 duration: 1:25
 publish_at: 2026-12-01T18:00:00+03:00
-youtube_id: 
+youtube_id: aj_Nblmo39E
 ---
 
 # Fuzzy Match Vendor Names & Remove Duplicates in Power Automate — No Code
 
 Match a misspelled supplier name to your ERP vendor master with a similarity score, or deduplicate JSON records, with legal suffixes like GmbH, BV and Ltd normalized, using one Zetaleap action. No code.
+
+[![Watch on YouTube](https://i.ytimg.com/vi/aj_Nblmo39E/maxresdefault.jpg)](https://www.youtube.com/watch?v=aj_Nblmo39E)
+
+📖 Read it on the site: [docs.zetaleap.com](https://docs.zetaleap.com/recipes/33-fuzzy-match-deduplicator/)
 
 ## What you'll learn
 
@@ -18,6 +22,16 @@ Match a misspelled supplier name to your ERP vendor master with a similarity sco
 - Add the Zetaleap Fuzzy Match & Deduplicator action and map the inputs
 - Wire the button, Best Match & Score Badge formulas in Power Apps
 - Match a misspelled supplier to the ERP master
+
+## Chapters
+
+- [00:00](https://www.youtube.com/watch?v=aj_Nblmo39E&t=0s) Intro
+- [00:11](https://www.youtube.com/watch?v=aj_Nblmo39E&t=11s) Create the flow & add Zetaleap Fuzzy Match & Deduplicator action
+- [00:26](https://www.youtube.com/watch?v=aj_Nblmo39E&t=26s) Return match results via fx expression and save
+- [00:39](https://www.youtube.com/watch?v=aj_Nblmo39E&t=39s) Wire button, Best Match & Score Badge formulas
+- [00:52](https://www.youtube.com/watch?v=aj_Nblmo39E&t=52s) Run it — match a misspelled supplier to the ERP master
+- [01:04](https://www.youtube.com/watch?v=aj_Nblmo39E&t=64s) Verify Zetaleap output & Respond payload in Run details
+- [01:14](https://www.youtube.com/watch?v=aj_Nblmo39E&t=74s) Need help or a custom solution?
 
 ## Prerequisites
 

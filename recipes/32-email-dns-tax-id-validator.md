@@ -5,12 +5,16 @@ recipe: 32
 category: Operations
 duration: 1:30
 publish_at: 2026-12-01T16:00:00+03:00
-youtube_id: 
+youtube_id: FA3Hht3goSQ
 ---
 
 # Validate Email Domains (MX, SPF, DMARC) & Tax IDs in Power Apps — No Code
 
 Check an email address live — syntax, disposable mail, MX, SPF and DMARC records — and validate a corporate tax ID checksum in one step, using one Zetaleap action. Block fake signups and typos in Power Apps forms. No code.
+
+[![Watch on YouTube](https://i.ytimg.com/vi/FA3Hht3goSQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=FA3Hht3goSQ)
+
+📖 Read it on the site: [docs.zetaleap.com](https://docs.zetaleap.com/recipes/32-email-dns-tax-id-validator/)
 
 ## What you'll learn
 
@@ -18,6 +22,16 @@ Check an email address live — syntax, disposable mail, MX, SPF and DMARC recor
 - Add the Zetaleap Email DNS & Tax ID Validator action and map the inputs
 - Wire the button, DNS Status & Tax Checksum formulas in Power Apps
 - Verify live MX, SPF, DMARC & checksum rules
+
+## Chapters
+
+- [00:00](https://www.youtube.com/watch?v=FA3Hht3goSQ&t=0s) Intro
+- [00:13](https://www.youtube.com/watch?v=FA3Hht3goSQ&t=13s) Create the flow & add Zetaleap Email DNS & Tax ID Validator action
+- [00:31](https://www.youtube.com/watch?v=FA3Hht3goSQ&t=31s) Return the validation JSON via fx expression and save
+- [00:43](https://www.youtube.com/watch?v=FA3Hht3goSQ&t=43s) Wire button, DNS Status & Tax Checksum formulas
+- [00:56](https://www.youtube.com/watch?v=FA3Hht3goSQ&t=56s) Run it — verify live MX, SPF, DMARC & checksum rules
+- [01:08](https://www.youtube.com/watch?v=FA3Hht3goSQ&t=68s) Verify Zetaleap output & Respond payload in Run details
+- [01:19](https://www.youtube.com/watch?v=FA3Hht3goSQ&t=79s) Need help or a custom solution?
 
 ## Prerequisites
 
