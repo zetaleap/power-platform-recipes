@@ -5,12 +5,16 @@ recipe: 41
 category: Documents & PDF
 duration: 1:29
 publish_at: 2026-12-03T14:00:00+03:00
-youtube_id: 
+youtube_id: y94OZpi-YT8
 ---
 
 # Watermark & Merge PDFs in Power Automate — Page Numbers & Page Extract, No Code
 
 Merge PDF files, stamp a diagonal CONFIDENTIAL watermark and page numbers, or extract page ranges in one action — no third-party PDF desktop tools, using one Zetaleap action. No code.
+
+[![Watch on YouTube](https://i.ytimg.com/vi/y94OZpi-YT8/maxresdefault.jpg)](https://www.youtube.com/watch?v=y94OZpi-YT8)
+
+📖 Read it on the site: [docs.zetaleap.com](https://docs.zetaleap.com/recipes/41-pdf-watermark-merge/)
 
 ## What you'll learn
 
@@ -18,6 +22,16 @@ Merge PDF files, stamp a diagonal CONFIDENTIAL watermark and page numbers, or ex
 - Add the Zetaleap PDF Watermark & Merge action and map the inputs
 - Wire the button, PDF Viewer & Page Count formulas in Power Apps
 - Stamp a diagonal watermark & page numbers
+
+## Chapters
+
+- [00:00](https://www.youtube.com/watch?v=y94OZpi-YT8&t=0s) Intro
+- [00:13](https://www.youtube.com/watch?v=y94OZpi-YT8&t=13s) Create the flow & add Zetaleap PDF Watermark & Merge action
+- [00:31](https://www.youtube.com/watch?v=y94OZpi-YT8&t=31s) Return the watermarked PDF JSON and save
+- [00:42](https://www.youtube.com/watch?v=y94OZpi-YT8&t=42s) Wire button, PDF Viewer & Page Count formulas
+- [00:55](https://www.youtube.com/watch?v=y94OZpi-YT8&t=55s) Run it — stamp a diagonal watermark & page numbers
+- [01:06](https://www.youtube.com/watch?v=y94OZpi-YT8&t=66s) Verify Zetaleap output & Respond payload in Run details
+- [01:18](https://www.youtube.com/watch?v=y94OZpi-YT8&t=78s) Need help or a custom solution?
 
 ## Prerequisites
 

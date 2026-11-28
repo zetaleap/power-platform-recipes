@@ -5,12 +5,16 @@ recipe: 37
 category: Data & JSON
 duration: 1:28
 publish_at: 2026-12-02T16:00:00+03:00
-youtube_id: 
+youtube_id: nmaDf5B0eSk
 ---
 
 # Convert XML to JSON in Power Automate — Parse ERP & SOAP Without xpath, No Code
 
 Convert ERP and SOAP XML payloads to clean JSON — or JSON back to XML — and query fields with built-in filters, using one Zetaleap action. No fragile xml() and xpath() expressions, no code.
+
+[![Watch on YouTube](https://i.ytimg.com/vi/nmaDf5B0eSk/maxresdefault.jpg)](https://www.youtube.com/watch?v=nmaDf5B0eSk)
+
+📖 Read it on the site: [docs.zetaleap.com](https://docs.zetaleap.com/recipes/37-xml-to-json-query/)
 
 ## What you'll learn
 
@@ -18,6 +22,16 @@ Convert ERP and SOAP XML payloads to clean JSON — or JSON back to XML — and 
 - Add the Zetaleap XML & JSON Converter action and map the inputs
 - Wire the button, JSON Output & Customer field formulas in Power Apps
 - Parse an ERP order XML into structured JSON
+
+## Chapters
+
+- [00:00](https://www.youtube.com/watch?v=nmaDf5B0eSk&t=0s) Intro
+- [00:12](https://www.youtube.com/watch?v=nmaDf5B0eSk&t=12s) Create the flow & add Zetaleap XML & JSON Converter action
+- [00:30](https://www.youtube.com/watch?v=nmaDf5B0eSk&t=30s) Return converted JSON via fx expression and save
+- [00:42](https://www.youtube.com/watch?v=nmaDf5B0eSk&t=42s) Wire button, JSON Output & Customer field formulas
+- [00:55](https://www.youtube.com/watch?v=nmaDf5B0eSk&t=55s) Run it — parse an ERP order XML into structured JSON
+- [01:06](https://www.youtube.com/watch?v=nmaDf5B0eSk&t=66s) Verify Zetaleap output & Respond payload in Run details
+- [01:17](https://www.youtube.com/watch?v=nmaDf5B0eSk&t=77s) Need help or a custom solution?
 
 ## Prerequisites
 

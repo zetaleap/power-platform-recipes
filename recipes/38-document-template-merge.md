@@ -5,12 +5,16 @@ recipe: 38
 category: Documents & PDF
 duration: 1:26
 publish_at: 2026-12-02T18:00:00+03:00
-youtube_id: 
+youtube_id: 1MbKHPmLcHY
 ---
 
 # Merge JSON into Word DOCX & Text Templates in Power Automate — Mail Merge, No Code
 
 Fill Word DOCX or Mustache text templates with JSON data — customer letters, approvals, contracts — and get the merged document back, without premium Word Online connectors, using one Zetaleap action. No code.
+
+[![Watch on YouTube](https://i.ytimg.com/vi/1MbKHPmLcHY/maxresdefault.jpg)](https://www.youtube.com/watch?v=1MbKHPmLcHY)
+
+📖 Read it on the site: [docs.zetaleap.com](https://docs.zetaleap.com/recipes/38-document-template-merge/)
 
 ## What you'll learn
 
@@ -18,6 +22,15 @@ Fill Word DOCX or Mustache text templates with JSON data — customer letters, a
 - Add the Zetaleap Document Template Merge action and map the inputs
 - Wire the button, Rendered Output & Token Count formulas in Power Apps
 - Merge 5 JSON tokens into an approval letter
+
+## Chapters
+
+- [00:00](https://www.youtube.com/watch?v=1MbKHPmLcHY&t=0s) Intro
+- [00:12](https://www.youtube.com/watch?v=1MbKHPmLcHY&t=12s) Create the flow & add Zetaleap Document Template Merge action
+- [00:31](https://www.youtube.com/watch?v=1MbKHPmLcHY&t=31s) Return the merged document JSON and save
+- [00:42](https://www.youtube.com/watch?v=1MbKHPmLcHY&t=42s) Wire button, Rendered Output & Token Count formulas
+- [00:55](https://www.youtube.com/watch?v=1MbKHPmLcHY&t=55s) Run it — merge 5 JSON tokens into an approval letter & verify the Respond payload
+- [01:16](https://www.youtube.com/watch?v=1MbKHPmLcHY&t=76s) Need help or a custom solution?
 
 ## Prerequisites
 

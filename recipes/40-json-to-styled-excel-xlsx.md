@@ -5,12 +5,16 @@ recipe: 40
 category: Documents & PDF
 duration: 1:28
 publish_at: 2026-12-03T12:00:00+03:00
-youtube_id: 
+youtube_id: LBxK8bN5l6w
 ---
 
 # Export JSON to a Styled Excel XLSX in Power Automate — No Excel Connector, No Code
 
 Generate a styled Excel workbook — headers, formats, typed numbers — from JSON rows in memory and save it to SharePoint or attach it to Outlook, with no Excel table and no Excel connector, using one Zetaleap action. No code.
+
+[![Watch on YouTube](https://i.ytimg.com/vi/LBxK8bN5l6w/maxresdefault.jpg)](https://www.youtube.com/watch?v=LBxK8bN5l6w)
+
+📖 Read it on the site: [docs.zetaleap.com](https://docs.zetaleap.com/recipes/40-json-to-styled-excel-xlsx/)
 
 ## What you'll learn
 
@@ -18,6 +22,15 @@ Generate a styled Excel workbook — headers, formats, typed numbers — from JS
 - Add the Zetaleap Styled XLSX Generator action and map the inputs
 - Wire the Export button, Filename & Base64 preview formulas in Power Apps
 - Build a styled 3-row Excel workbook in memory
+
+## Chapters
+
+- [00:00](https://www.youtube.com/watch?v=LBxK8bN5l6w&t=0s) Intro
+- [00:12](https://www.youtube.com/watch?v=LBxK8bN5l6w&t=12s) Create the flow & add Zetaleap Styled XLSX Generator action
+- [00:29](https://www.youtube.com/watch?v=LBxK8bN5l6w&t=29s) Return workbook metadata & Base64 via fx expression
+- [00:42](https://www.youtube.com/watch?v=LBxK8bN5l6w&t=42s) Wire Export button, Filename & Base64 preview formulas
+- [00:55](https://www.youtube.com/watch?v=LBxK8bN5l6w&t=55s) Run it — build a styled 3-row Excel workbook in memory & verify the Respond payload
+- [01:17](https://www.youtube.com/watch?v=LBxK8bN5l6w&t=77s) Need help or a custom solution?
 
 ## Prerequisites
 

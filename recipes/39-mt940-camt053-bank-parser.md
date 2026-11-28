@@ -5,12 +5,16 @@ recipe: 39
 category: Finance
 duration: 1:35
 publish_at: 2026-12-03T10:00:00+03:00
-youtube_id: 
+youtube_id: wrUddIBIA6M
 ---
 
 # Parse MT940 & CAMT.053 Bank Statements in Power Automate — Reconciliation, No Code
 
 Parse SWIFT MT940 and ISO 20022 CAMT.053 bank statements into balances and ledger lines — IBAN, credits, debits, remittance text — ready for ERP reconciliation, using one Zetaleap action. No code.
+
+[![Watch on YouTube](https://i.ytimg.com/vi/wrUddIBIA6M/maxresdefault.jpg)](https://www.youtube.com/watch?v=wrUddIBIA6M)
+
+📖 Read it on the site: [docs.zetaleap.com](https://docs.zetaleap.com/recipes/39-mt940-camt053-bank-parser/)
 
 ## What you'll learn
 
@@ -18,6 +22,16 @@ Parse SWIFT MT940 and ISO 20022 CAMT.053 bank statements into balances and ledge
 - Add the Zetaleap SWIFT MT940 / CAMT.053 Parser action and map the inputs
 - Wire the button, Account IBAN & Transactions Gallery formulas in Power Apps
 - Parse MT940 opening balance & ledger entries
+
+## Chapters
+
+- [00:00](https://www.youtube.com/watch?v=wrUddIBIA6M&t=0s) Intro
+- [00:16](https://www.youtube.com/watch?v=wrUddIBIA6M&t=16s) Create the flow & add Zetaleap SWIFT MT940 / CAMT.053 Parser action
+- [00:36](https://www.youtube.com/watch?v=wrUddIBIA6M&t=36s) Return parsed ledger JSON via fx expression and save
+- [00:48](https://www.youtube.com/watch?v=wrUddIBIA6M&t=48s) Wire button, Account IBAN & Transactions Gallery formulas
+- [01:01](https://www.youtube.com/watch?v=wrUddIBIA6M&t=61s) Run it — parse MT940 opening balance & ledger entries
+- [01:13](https://www.youtube.com/watch?v=wrUddIBIA6M&t=73s) Verify Zetaleap output & Respond payload in Run details
+- [01:25](https://www.youtube.com/watch?v=wrUddIBIA6M&t=85s) Need help or a custom solution?
 
 ## Prerequisites
 
