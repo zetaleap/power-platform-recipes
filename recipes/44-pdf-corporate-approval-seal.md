@@ -5,12 +5,16 @@ recipe: 44
 category: Documents & PDF
 duration: 1:29
 publish_at: 2026-12-04T10:00:00+03:00
-youtube_id: 
+youtube_id: iZPw29ZhZ78
 ---
 
 # Stamp an Approval Seal on PDFs in Power Automate — APPROVED Invoices, No Code
 
 Stamp a corporate APPROVED seal — or your own PNG badge — with name and date onto PDF invoices and purchase orders right after an approval completes, using one Zetaleap action. No code.
+
+[![Watch on YouTube](https://i.ytimg.com/vi/iZPw29ZhZ78/maxresdefault.jpg)](https://www.youtube.com/watch?v=iZPw29ZhZ78)
+
+📖 Read it on the site: [docs.zetaleap.com](https://docs.zetaleap.com/recipes/44-pdf-corporate-approval-seal/)
 
 ## What you'll learn
 
@@ -18,6 +22,16 @@ Stamp a corporate APPROVED seal — or your own PNG badge — with name and date
 - Add the Zetaleap Corporate Approval Seal action and map the inputs
 - Wire the button, PDF Viewer & Pages Stamped formulas in Power Apps
 - Stamp a green APPROVED Finance Ops seal
+
+## Chapters
+
+- [00:00](https://www.youtube.com/watch?v=iZPw29ZhZ78&t=0s) Intro
+- [00:12](https://www.youtube.com/watch?v=iZPw29ZhZ78&t=12s) Create the flow & add Zetaleap Corporate Approval Seal action
+- [00:30](https://www.youtube.com/watch?v=iZPw29ZhZ78&t=30s) Return stamped PDF JSON via fx expression and save
+- [00:43](https://www.youtube.com/watch?v=iZPw29ZhZ78&t=43s) Wire button, PDF Viewer & Pages Stamped formulas
+- [00:56](https://www.youtube.com/watch?v=iZPw29ZhZ78&t=56s) Run it — stamp a green APPROVED Finance Ops seal
+- [01:06](https://www.youtube.com/watch?v=iZPw29ZhZ78&t=66s) Verify Zetaleap output & Respond payload in Run details
+- [01:18](https://www.youtube.com/watch?v=iZPw29ZhZ78&t=78s) Need help or a custom solution?
 
 ## Prerequisites
 

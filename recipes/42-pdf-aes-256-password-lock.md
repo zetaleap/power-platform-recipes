@@ -5,12 +5,16 @@ recipe: 42
 category: Documents & PDF
 duration: 1:30
 publish_at: 2026-12-03T16:00:00+03:00
-youtube_id: 
+youtube_id: YT25W-VuU4Y
 ---
 
 # Password-Protect PDFs with AES-256 in Power Automate — Lock & Unlock, No Code
 
 Encrypt a PDF with an AES-256 password — payslips, HR letters, statements — or unlock an incoming protected PDF, and attach it straight to Outlook, using one Zetaleap action. No code.
+
+[![Watch on YouTube](https://i.ytimg.com/vi/YT25W-VuU4Y/maxresdefault.jpg)](https://www.youtube.com/watch?v=YT25W-VuU4Y)
+
+📖 Read it on the site: [docs.zetaleap.com](https://docs.zetaleap.com/recipes/42-pdf-aes-256-password-lock/)
 
 ## What you'll learn
 
@@ -18,6 +22,15 @@ Encrypt a PDF with an AES-256 password — payslips, HR letters, statements — 
 - Add the Zetaleap AES-256 PDF Protect / Unlock action and map the inputs
 - Wire the button, Encryption Badge & Byte Size formulas in Power Apps
 - Lock an HR payslip with AES-256 encryption
+
+## Chapters
+
+- [00:00](https://www.youtube.com/watch?v=YT25W-VuU4Y&t=0s) Intro
+- [00:13](https://www.youtube.com/watch?v=YT25W-VuU4Y&t=13s) Create the flow & add Zetaleap AES-256 PDF Protect / Unlock action
+- [00:32](https://www.youtube.com/watch?v=YT25W-VuU4Y&t=32s) Return protected PDF JSON via fx expression and save
+- [00:45](https://www.youtube.com/watch?v=YT25W-VuU4Y&t=45s) Wire button, Encryption Badge & Byte Size formulas
+- [00:58](https://www.youtube.com/watch?v=YT25W-VuU4Y&t=58s) Run it — lock an HR payslip with AES-256 encryption & verify the Respond payload
+- [01:20](https://www.youtube.com/watch?v=YT25W-VuU4Y&t=80s) Need help or a custom solution?
 
 ## Prerequisites
 

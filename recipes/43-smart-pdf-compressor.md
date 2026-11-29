@@ -5,12 +5,16 @@ recipe: 43
 category: Documents & PDF
 duration: 1:27
 publish_at: 2026-12-03T18:00:00+03:00
-youtube_id: 
+youtube_id: 0cSE2Dj4X2I
 ---
 
 # Compress Large PDFs in Power Automate — Shrink 7 MB Scans to Under 2 MB, No Code
 
 Shrink oversized scanned PDFs with screen, ebook or prepress presets — 7.1 MB down to 1.8 MB — so they fit email limits and save SharePoint storage, using one Zetaleap action. No code.
+
+[![Watch on YouTube](https://i.ytimg.com/vi/0cSE2Dj4X2I/maxresdefault.jpg)](https://www.youtube.com/watch?v=0cSE2Dj4X2I)
+
+📖 Read it on the site: [docs.zetaleap.com](https://docs.zetaleap.com/recipes/43-smart-pdf-compressor/)
 
 ## What you'll learn
 
@@ -18,6 +22,15 @@ Shrink oversized scanned PDFs with screen, ebook or prepress presets — 7.1 MB 
 - Add the Zetaleap Smart PDF Compressor action and map the inputs
 - Wire the button, Savings Percentage & Final Size formulas in Power Apps
 - Shrink a 7.1 MB scanned PDF down to 1.8 MB
+
+## Chapters
+
+- [00:00](https://www.youtube.com/watch?v=0cSE2Dj4X2I&t=0s) Intro
+- [00:13](https://www.youtube.com/watch?v=0cSE2Dj4X2I&t=13s) Create the flow & add Zetaleap Smart PDF Compressor action
+- [00:31](https://www.youtube.com/watch?v=0cSE2Dj4X2I&t=31s) Return compressed PDF JSON via fx expression and save
+- [00:43](https://www.youtube.com/watch?v=0cSE2Dj4X2I&t=43s) Wire button, Savings Percentage & Final Size formulas
+- [00:56](https://www.youtube.com/watch?v=0cSE2Dj4X2I&t=56s) Run it — shrink a 7.1 MB scanned PDF down to 1.8 MB & verify the Respond payload
+- [01:16](https://www.youtube.com/watch?v=0cSE2Dj4X2I&t=76s) Need help or a custom solution?
 
 ## Prerequisites
 
