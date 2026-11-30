@@ -5,12 +5,16 @@ recipe: 50
 category: Data & JSON
 duration: 1:28
 publish_at: 2026-12-05T12:00:00+03:00
-youtube_id: 
+youtube_id: ARJYKMQQWAg
 ---
 
 # Parse .EML Emails & Extract Attachments in Power Automate — No Outlook, No Code
 
 Parse RFC 5322 .eml files — from, to, subject, body — and extract their attachments as Base64 from SharePoint archives or legal discovery folders, using one Zetaleap action. No Outlook desktop, no code.
+
+[![Watch on YouTube](https://i.ytimg.com/vi/ARJYKMQQWAg/maxresdefault.jpg)](https://www.youtube.com/watch?v=ARJYKMQQWAg)
+
+📖 Read it on the site: [docs.zetaleap.com](https://docs.zetaleap.com/recipes/50-parse-eml-email-attachments/)
 
 ## What you'll learn
 
@@ -18,6 +22,16 @@ Parse RFC 5322 .eml files — from, to, subject, body — and extract their atta
 - Add the Zetaleap EML Email Parser action and map the inputs
 - Wire the button, Subject label & Attachments Gallery formulas in Power Apps
 - Extract headers & po-lines.csv attachment
+
+## Chapters
+
+- [00:00](https://www.youtube.com/watch?v=ARJYKMQQWAg&t=0s) Intro
+- [00:12](https://www.youtube.com/watch?v=ARJYKMQQWAg&t=12s) Create the flow & add Zetaleap EML Email Parser action
+- [00:30](https://www.youtube.com/watch?v=ARJYKMQQWAg&t=30s) Return parsed email JSON via fx expression and save
+- [00:42](https://www.youtube.com/watch?v=ARJYKMQQWAg&t=42s) Wire button, Subject label & Attachments Gallery formulas
+- [00:55](https://www.youtube.com/watch?v=ARJYKMQQWAg&t=55s) Run it — extract headers & po-lines.csv attachment
+- [01:07](https://www.youtube.com/watch?v=ARJYKMQQWAg&t=67s) Verify Zetaleap output & Respond payload in Run details
+- [01:17](https://www.youtube.com/watch?v=ARJYKMQQWAg&t=77s) Need help or a custom solution?
 
 ## Prerequisites
 

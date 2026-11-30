@@ -5,12 +5,16 @@ recipe: 48
 category: Documents & PDF
 duration: 1:29
 publish_at: 2026-12-04T18:00:00+03:00
-youtube_id: 
+youtube_id: 5rAEx3s_jRo
 ---
 
 # Extract Text, Tables & Metadata from Word DOCX in Power Automate — No Code
 
 Extract plain text, headings, tables and author metadata from Word DOCX files — ready for AI summaries, RAG chunking, search indexing or Dataverse — using one Zetaleap action. No code.
+
+[![Watch on YouTube](https://i.ytimg.com/vi/5rAEx3s_jRo/maxresdefault.jpg)](https://www.youtube.com/watch?v=5rAEx3s_jRo)
+
+📖 Read it on the site: [docs.zetaleap.com](https://docs.zetaleap.com/recipes/48-extract-word-docx-content/)
 
 ## What you'll learn
 
@@ -18,6 +22,16 @@ Extract plain text, headings, tables and author metadata from Word DOCX files �
 - Add the Zetaleap DOCX Content Extractor action and map the inputs
 - Wire the button, Document Title & Word Count formulas in Power Apps
 - Extract headings, tables & metadata cleanly
+
+## Chapters
+
+- [00:00](https://www.youtube.com/watch?v=5rAEx3s_jRo&t=0s) Intro
+- [00:12](https://www.youtube.com/watch?v=5rAEx3s_jRo&t=12s) Create the flow & add Zetaleap DOCX Content Extractor action
+- [00:30](https://www.youtube.com/watch?v=5rAEx3s_jRo&t=30s) Return extracted DOCX JSON via fx expression and save
+- [00:43](https://www.youtube.com/watch?v=5rAEx3s_jRo&t=43s) Wire button, Document Title & Word Count formulas
+- [00:56](https://www.youtube.com/watch?v=5rAEx3s_jRo&t=56s) Run it — extract headings, tables & metadata cleanly
+- [01:07](https://www.youtube.com/watch?v=5rAEx3s_jRo&t=67s) Verify Zetaleap output & Respond payload in Run details
+- [01:18](https://www.youtube.com/watch?v=5rAEx3s_jRo&t=78s) Need help or a custom solution?
 
 ## Prerequisites
 

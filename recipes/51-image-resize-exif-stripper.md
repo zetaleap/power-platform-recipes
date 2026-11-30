@@ -5,12 +5,16 @@ recipe: 51
 category: Security & Compliance
 duration: 1:31
 publish_at: 2026-12-05T14:00:00+03:00
-youtube_id: 
+youtube_id: 1Eya_pEmj2g
 ---
 
 # Resize Images & Remove EXIF GPS Data in Power Automate — WebP & Watermark, No Code
 
 Resize and convert camera photos to WebP, add a watermark and strip EXIF metadata including GPS location — 4.8 MB down to 184 KB — for privacy-safe Dataverse and SharePoint libraries, using one Zetaleap action. No code.
+
+[![Watch on YouTube](https://i.ytimg.com/vi/1Eya_pEmj2g/maxresdefault.jpg)](https://www.youtube.com/watch?v=1Eya_pEmj2g)
+
+📖 Read it on the site: [docs.zetaleap.com](https://docs.zetaleap.com/recipes/51-image-resize-exif-stripper/)
 
 ## What you'll learn
 
@@ -18,6 +22,16 @@ Resize and convert camera photos to WebP, add a watermark and strip EXIF metadat
 - Add the Zetaleap Image Resize & EXIF Stripper action and map the inputs
 - Wire the button, Savings Badge & EXIF Status formulas in Power Apps
 - Shrink a 4.8 MB camera photo & wipe GPS data
+
+## Chapters
+
+- [00:00](https://www.youtube.com/watch?v=1Eya_pEmj2g&t=0s) Intro
+- [00:14](https://www.youtube.com/watch?v=1Eya_pEmj2g&t=14s) Create the flow & add Zetaleap Image Resize & EXIF Stripper action
+- [00:32](https://www.youtube.com/watch?v=1Eya_pEmj2g&t=32s) Return optimized image JSON via fx expression and save
+- [00:44](https://www.youtube.com/watch?v=1Eya_pEmj2g&t=44s) Wire button, Savings Badge & EXIF Status formulas
+- [00:57](https://www.youtube.com/watch?v=1Eya_pEmj2g&t=57s) Run it — shrink a 4.8 MB camera photo & wipe GPS data
+- [01:10](https://www.youtube.com/watch?v=1Eya_pEmj2g&t=70s) Verify Zetaleap output & Respond payload in Run details
+- [01:20](https://www.youtube.com/watch?v=1Eya_pEmj2g&t=80s) Need help or a custom solution?
 
 ## Prerequisites
 

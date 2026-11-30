@@ -5,12 +5,16 @@ recipe: 49
 category: Data & JSON
 duration: 1:30
 publish_at: 2026-12-05T10:00:00+03:00
-youtube_id: 
+youtube_id: Ps7tkK2nPDA
 ---
 
 # Create & Extract ZIP Files in Power Automate — In-Memory ZIP Pack & Unpack, No Code
 
 Bundle several files into a ZIP archive in memory — or unpack an incoming ZIP attachment — and save it to SharePoint, using one Zetaleap action. No OneDrive extract, no temp folders, no code.
+
+[![Watch on YouTube](https://i.ytimg.com/vi/Ps7tkK2nPDA/maxresdefault.jpg)](https://www.youtube.com/watch?v=Ps7tkK2nPDA)
+
+📖 Read it on the site: [docs.zetaleap.com](https://docs.zetaleap.com/recipes/49-in-memory-zip-pack-unpack/)
 
 ## What you'll learn
 
@@ -18,6 +22,16 @@ Bundle several files into a ZIP archive in memory — or unpack an incoming ZIP 
 - Add the Zetaleap In-Memory ZIP Archive action and map the inputs
 - Wire the button, Archive Name & File Count formulas in Power Apps
 - Bundle 3 audit files into q4-audit-pack.zip
+
+## Chapters
+
+- [00:00](https://www.youtube.com/watch?v=Ps7tkK2nPDA&t=0s) Intro
+- [00:12](https://www.youtube.com/watch?v=Ps7tkK2nPDA&t=12s) Create the flow & add Zetaleap In-Memory ZIP Archive action
+- [00:31](https://www.youtube.com/watch?v=Ps7tkK2nPDA&t=31s) Return packed ZIP JSON via fx expression and save
+- [00:43](https://www.youtube.com/watch?v=Ps7tkK2nPDA&t=43s) Wire button, Archive Name & File Count formulas
+- [00:56](https://www.youtube.com/watch?v=Ps7tkK2nPDA&t=56s) Run it — bundle 3 audit files into q4-audit-pack.zip
+- [01:08](https://www.youtube.com/watch?v=Ps7tkK2nPDA&t=68s) Verify Zetaleap output & Respond payload in Run details
+- [01:20](https://www.youtube.com/watch?v=Ps7tkK2nPDA&t=80s) Need help or a custom solution?
 
 ## Prerequisites
 
