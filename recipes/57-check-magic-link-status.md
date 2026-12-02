@@ -5,12 +5,16 @@ recipe: 57
 category: Links & Portals
 duration: 1:23
 publish_at: 2026-12-06T16:00:00+03:00
-youtube_id: 
+youtube_id: OQXUwq-F-9w
 ---
 
 # Check External Approval Status in Power Automate — Magic Link Decision, No Code
 
 Read the live decision of an external approval magic link — APPROVED or REJECTED, approver, comment, timestamp — with an immutable audit trail, and continue your ERP or Teams flow, using one Zetaleap action. No code.
+
+[![Watch on YouTube](https://i.ytimg.com/vi/OQXUwq-F-9w/maxresdefault.jpg)](https://www.youtube.com/watch?v=OQXUwq-F-9w)
+
+📖 Read it on the site: [docs.zetaleap.com](https://docs.zetaleap.com/recipes/57-check-magic-link-status/)
 
 ## What you'll learn
 
@@ -18,6 +22,16 @@ Read the live decision of an external approval magic link — APPROVED or REJECT
 - Add the Zetaleap Get Magic Link Status action and map the inputs
 - Wire the button, Decision Badge & Approver Note formulas in Power Apps
 - Retrieve the live APPROVED external decision
+
+## Chapters
+
+- [00:00](https://www.youtube.com/watch?v=OQXUwq-F-9w&t=0s) Intro
+- [00:11](https://www.youtube.com/watch?v=OQXUwq-F-9w&t=11s) Create the flow & add Zetaleap Get Magic Link Status action
+- [00:26](https://www.youtube.com/watch?v=OQXUwq-F-9w&t=26s) Return status JSON via fx expression and save
+- [00:38](https://www.youtube.com/watch?v=OQXUwq-F-9w&t=38s) Wire button, Decision Badge & Approver Note formulas
+- [00:51](https://www.youtube.com/watch?v=OQXUwq-F-9w&t=51s) Run it — retrieve the live APPROVED external decision
+- [01:01](https://www.youtube.com/watch?v=OQXUwq-F-9w&t=61s) Verify Zetaleap output & Respond payload in Run details
+- [01:12](https://www.youtube.com/watch?v=OQXUwq-F-9w&t=72s) Need help or a custom solution?
 
 ## Prerequisites
 

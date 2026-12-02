@@ -5,12 +5,16 @@ recipe: 53
 category: Documents & PDF
 duration: 1:28
 publish_at: 2026-12-05T18:00:00+03:00
-youtube_id: 
+youtube_id: MTgw35GEvsg
 ---
 
 # Convert Word, Excel & PowerPoint to PDF in Power Automate — No OneDrive, No Code
 
 Convert DOCX, XLSX or PPTX files to PDF in one action and save them to SharePoint — no OneDrive conversion limits, no premium connectors, using one Zetaleap action. No code.
+
+[![Watch on YouTube](https://i.ytimg.com/vi/MTgw35GEvsg/maxresdefault.jpg)](https://www.youtube.com/watch?v=MTgw35GEvsg)
+
+📖 Read it on the site: [docs.zetaleap.com](https://docs.zetaleap.com/recipes/53-office-docx-xlsx-pptx-to-pdf/)
 
 ## What you'll learn
 
@@ -18,6 +22,15 @@ Convert DOCX, XLSX or PPTX files to PDF in one action and save them to SharePoin
 - Add the Zetaleap Office to PDF Converter action and map the inputs
 - Wire the button, PDF Viewer & Page Count formulas in Power Apps
 - Convert a 6-page Word proposal into PDF
+
+## Chapters
+
+- [00:00](https://www.youtube.com/watch?v=MTgw35GEvsg&t=0s) Intro
+- [00:13](https://www.youtube.com/watch?v=MTgw35GEvsg&t=13s) Create the flow & add Zetaleap Office to PDF Converter action
+- [00:31](https://www.youtube.com/watch?v=MTgw35GEvsg&t=31s) Return converted PDF JSON via fx expression and save
+- [00:43](https://www.youtube.com/watch?v=MTgw35GEvsg&t=43s) Wire button, PDF Viewer & Page Count formulas
+- [00:56](https://www.youtube.com/watch?v=MTgw35GEvsg&t=56s) Run it — convert a 6-page Word proposal into PDF & verify the Respond payload
+- [01:17](https://www.youtube.com/watch?v=MTgw35GEvsg&t=77s) Need help or a custom solution?
 
 ## Prerequisites
 

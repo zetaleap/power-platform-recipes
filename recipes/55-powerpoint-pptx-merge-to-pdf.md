@@ -5,12 +5,16 @@ recipe: 55
 category: Documents & PDF
 duration: 1:31
 publish_at: 2026-12-06T12:00:00+03:00
-youtube_id: 
+youtube_id: BdsBUMCL6dI
 ---
 
 # Generate PowerPoint Decks from Data in Power Automate — PPTX & PDF, No Code
 
 Fill PowerPoint slide placeholders from CRM or Power Apps data and export a personalized deck as PPTX or PDF — QBRs, proposals, client reports — using one Zetaleap action. No code.
+
+[![Watch on YouTube](https://i.ytimg.com/vi/BdsBUMCL6dI/maxresdefault.jpg)](https://www.youtube.com/watch?v=BdsBUMCL6dI)
+
+📖 Read it on the site: [docs.zetaleap.com](https://docs.zetaleap.com/recipes/55-powerpoint-pptx-merge-to-pdf/)
 
 ## What you'll learn
 
@@ -18,6 +22,16 @@ Fill PowerPoint slide placeholders from CRM or Power Apps data and export a pers
 - Add the Zetaleap PowerPoint Template Merge action and map the inputs
 - Wire the button, Deck PDF Viewer & Slide Count formulas in Power Apps
 - Generate a personalized 8-slide QBR deck
+
+## Chapters
+
+- [00:00](https://www.youtube.com/watch?v=BdsBUMCL6dI&t=0s) Intro
+- [00:12](https://www.youtube.com/watch?v=BdsBUMCL6dI&t=12s) Create the flow & add Zetaleap PowerPoint Template Merge action
+- [00:33](https://www.youtube.com/watch?v=BdsBUMCL6dI&t=33s) Return merged presentation JSON via fx expression
+- [00:45](https://www.youtube.com/watch?v=BdsBUMCL6dI&t=45s) Wire button, Deck PDF Viewer & Slide Count formulas
+- [00:58](https://www.youtube.com/watch?v=BdsBUMCL6dI&t=58s) Run it — generate a personalized 8-slide QBR deck
+- [01:08](https://www.youtube.com/watch?v=BdsBUMCL6dI&t=68s) Verify Zetaleap output & Respond payload in Run details
+- [01:20](https://www.youtube.com/watch?v=BdsBUMCL6dI&t=80s) Need help or a custom solution?
 
 ## Prerequisites
 

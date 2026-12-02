@@ -5,12 +5,16 @@ recipe: 56
 category: Operations
 duration: 1:20
 publish_at: 2026-12-06T14:00:00+03:00
-youtube_id: 
+youtube_id: KIFAJ6jWTnY
 ---
 
 # Create Cloud Folders from Power Apps — Zetaleap Drive File Manager, No Code
 
 Create color-coded client folders in Zetaleap Drive straight from Power Apps and list their contents in a gallery — a simple cloud document portal — using Zetaleap actions in Power Automate. No code.
+
+[![Watch on YouTube](https://i.ytimg.com/vi/KIFAJ6jWTnY/maxresdefault.jpg)](https://www.youtube.com/watch?v=KIFAJ6jWTnY)
+
+📖 Read it on the site: [docs.zetaleap.com](https://docs.zetaleap.com/recipes/56-zetaleap-cloud-drive-manager/)
 
 ## What you'll learn
 
@@ -18,6 +22,15 @@ Create color-coded client folders in Zetaleap Drive straight from Power Apps and
 - Add the Zetaleap Create Folder in Drive action and map the inputs
 - Wire the button, Drive Gallery & Provision Status formulas in Power Apps
 - Provision a color-coded client folder live
+
+## Chapters
+
+- [00:00](https://www.youtube.com/watch?v=KIFAJ6jWTnY&t=0s) Intro
+- [00:11](https://www.youtube.com/watch?v=KIFAJ6jWTnY&t=11s) Create the flow & add Zetaleap Create Folder in Drive action
+- [00:25](https://www.youtube.com/watch?v=KIFAJ6jWTnY&t=25s) Return Drive folder JSON and save
+- [00:36](https://www.youtube.com/watch?v=KIFAJ6jWTnY&t=36s) Wire button, Drive Gallery & Provision Status formulas
+- [00:49](https://www.youtube.com/watch?v=KIFAJ6jWTnY&t=49s) Run it — provision a color-coded client folder live & verify the Respond payload
+- [01:09](https://www.youtube.com/watch?v=KIFAJ6jWTnY&t=69s) Need help or a custom solution?
 
 ## Prerequisites
 

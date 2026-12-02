@@ -5,12 +5,16 @@ recipe: 54
 category: Documents & PDF
 duration: 1:28
 publish_at: 2026-12-06T10:00:00+03:00
-youtube_id: 
+youtube_id: olmLVEwCfgg
 ---
 
 # Fill Excel & PowerPoint Templates with Data in Power Automate — Quote Rows, No Code
 
 Populate Excel and PowerPoint templates with JSON — single fields and repeating rows like quote lines — while formulas and styling stay intact, or list every placeholder tag first, using one Zetaleap action. No code.
+
+[![Watch on YouTube](https://i.ytimg.com/vi/olmLVEwCfgg/maxresdefault.jpg)](https://www.youtube.com/watch?v=olmLVEwCfgg)
+
+📖 Read it on the site: [docs.zetaleap.com](https://docs.zetaleap.com/recipes/54-populate-excel-pptx-template/)
 
 ## What you'll learn
 
@@ -18,6 +22,16 @@ Populate Excel and PowerPoint templates with JSON — single fields and repeatin
 - Add the Zetaleap Office Template Populate action and map the inputs
 - Wire the button, Output Filename & Status Badge formulas in Power Apps
 - Fill scalar fields & repeating quote rows
+
+## Chapters
+
+- [00:00](https://www.youtube.com/watch?v=olmLVEwCfgg&t=0s) Intro
+- [00:11](https://www.youtube.com/watch?v=olmLVEwCfgg&t=11s) Create the flow & add Zetaleap Office Template Populate action
+- [00:30](https://www.youtube.com/watch?v=olmLVEwCfgg&t=30s) Return populated workbook JSON via fx expression
+- [00:43](https://www.youtube.com/watch?v=olmLVEwCfgg&t=43s) Wire button, Output Filename & Status Badge formulas
+- [00:55](https://www.youtube.com/watch?v=olmLVEwCfgg&t=55s) Run it — fill scalar fields & repeating quote rows
+- [01:06](https://www.youtube.com/watch?v=olmLVEwCfgg&t=66s) Verify Zetaleap output & Respond payload in Run details
+- [01:17](https://www.youtube.com/watch?v=olmLVEwCfgg&t=77s) Need help or a custom solution?
 
 ## Prerequisites
 

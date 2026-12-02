@@ -5,12 +5,16 @@ recipe: 52
 category: Security & Compliance
 duration: 1:28
 publish_at: 2026-12-05T16:00:00+03:00
-youtube_id: 
+youtube_id: bODTsh5q6Q4
 ---
 
 # Scan Uploaded Files for Malware & OCR Text in Power Automate — Multilingual, No Code
 
 Check uploaded files against malware signatures and extract OCR text in English, Turkish or German in one step — gate external portal uploads and index scanned invoices into Dataverse, using one Zetaleap action. No code.
+
+[![Watch on YouTube](https://i.ytimg.com/vi/bODTsh5q6Q4/maxresdefault.jpg)](https://www.youtube.com/watch?v=bODTsh5q6Q4)
+
+📖 Read it on the site: [docs.zetaleap.com](https://docs.zetaleap.com/recipes/52-threat-scan-multilingual-ocr/)
 
 ## What you'll learn
 
@@ -18,6 +22,16 @@ Check uploaded files against malware signatures and extract OCR text in English,
 - Add the Zetaleap Threat Scan & Multilingual OCR action and map the inputs
 - Wire the button, Clean Verdict badge & OCR Text formulas in Power Apps
 - Verify file safety & extract invoice OCR text
+
+## Chapters
+
+- [00:00](https://www.youtube.com/watch?v=bODTsh5q6Q4&t=0s) Intro
+- [00:12](https://www.youtube.com/watch?v=bODTsh5q6Q4&t=12s) Create the flow & add Zetaleap Threat Scan & Multilingual OCR action
+- [00:30](https://www.youtube.com/watch?v=bODTsh5q6Q4&t=30s) Return scan & OCR JSON via fx expression and save
+- [00:42](https://www.youtube.com/watch?v=bODTsh5q6Q4&t=42s) Wire button, Clean Verdict badge & OCR Text formulas
+- [00:55](https://www.youtube.com/watch?v=bODTsh5q6Q4&t=55s) Run it — verify file safety & extract invoice OCR text
+- [01:06](https://www.youtube.com/watch?v=bODTsh5q6Q4&t=66s) Verify Zetaleap output & Respond payload in Run details
+- [01:17](https://www.youtube.com/watch?v=bODTsh5q6Q4&t=77s) Need help or a custom solution?
 
 ## Prerequisites
 
